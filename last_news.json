@@ -1,365 +1,493 @@
 {
- "saved": "2026-12-13T20:38:48.304612+09:00",
+ "saved": "2026-12-14T17:01:56.283772+09:00",
  "items": {
+  "1-1": {
+   "cat": "자사뉴스",
+   "title": "대동, 중대형 트랙터 판매 늘며 50% 성장",
+   "desc": "대동의 올해 대양주 매출이 전년보다 50% 늘어난 334억원을 기록했다. 판매 대수 증가율은 14%였다. 상대적으로 단가가 높은 중대형 트랙터의 판매 비중이 커지면서 매출 증가율이 판매량 증가율을 크게 웃돌았다. 대동은...",
+   "url": "https://www.ddaily.co.kr/page/view/2026121416541094795",
+   "naver": "https://n.news.naver.com/mnews/article/138/0002252039?sid=105",
+   "pub": "2026-12-14T16:55:00+09:00"
+  },
+  "1-2": {
+   "cat": "자사뉴스",
+   "title": "대동, 호주·뉴질랜드서 매출 50% 껑충...해외 매출 포트폴리오 다변화...",
+   "desc": "기록한 대동이 호주와 뉴질랜드 등 대양주 시장에서 돌파구를 찾고 있다. 판매 단가가 높은 중대형 트랙터를 앞세워 올해 대양주 매출을 전년보다 50% 끌어올렸다. 대동은 14일 올해 대양주 지역 매출이 전년 대비 50...",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=733746",
+   "naver": "https://www.hidomin.com/news/articleView.html?idxno=733746",
+   "pub": "2026-12-14T16:08:00+09:00"
+  },
+  "1-3": {
+   "cat": "자사뉴스",
+   "title": "대동, 대양주 매출 50% 증가한 334억원…중대형 트랙터 판매 확대",
+   "desc": "대동이 중대형 트랙터 판매 확대에 힘입어 올해 대양주 지역에서 전년 대비 50% 증가한 334억 원의 매출을 기록했다고 14일 밝혔다. 대동의 중대형 트랙터 HX 시리즈./사진=대동 제공 대양주 트랙터 판매량은 지난해보다 14...",
+   "url": "https://www.mediapen.com/news/view/1144592",
+   "naver": "https://www.mediapen.com/news/view/1144592",
+   "pub": "2026-12-14T15:44:00+09:00"
+  },
+  "1-4": {
+   "cat": "자사뉴스",
+   "title": "대동, 호주·뉴질랜드서 트랙터 '질주'…매출 50%↑",
+   "desc": "대동은 호주와 뉴질랜드에서 중대형 트랙터 판매를 늘리며 해외시장 확대에 속도를 내고 있다. 대동은 올해 대양주 지역 매출액이 전년 대비 50% 증가한 334억원을 기록했다고 14일 밝혔다. 같은 기간 트랙터 판매 대수는...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094855",
+   "naver": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094855",
+   "pub": "2026-12-14T14:18:00+09:00"
+  },
+  "1-5": {
+   "cat": "자사뉴스",
+   "title": "대동, 대양주 매출 50% 증가…\"북미 의존도 낮춘다\"",
+   "desc": "대동이 호주와 뉴질랜드에서 중대형 트랙터 판매를 확대하며 해외 매출 다변화에 나서고 있다. 대동은 올해 대양주 지역 매출이 전년 대비 50% 증가한 334억원을 기록했다고 14일 밝혔다. 올해 대동의 대양주 트랙터...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612140150",
+   "naver": "https://www.sentv.co.kr/article/view/sentv202612140150",
+   "pub": "2026-12-14T14:12:00+09:00"
+  },
+  "1-6": {
+   "cat": "자사뉴스",
+   "title": "대동, 대양주 중대형 트랙터 334억 매출…북미 부진 넘을 새 돌파구",
+   "desc": "대동이 올해 오세아니아 시장에서 연간 매출 334억원을 달성하며 북미 의존도를 낮출 새 성장 축을 확보했다. 대동은 올해 호주와 뉴질랜드 지역 합산 매출이 지난해보다 50% 급증했다고 14일 밝혔다. 주력 무대인 북미...",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=294450",
+   "naver": "https://www.goodkyung.com/news/articleView.html?idxno=294450",
+   "pub": "2026-12-14T13:24:00+09:00"
+  },
+  "1-7": {
+   "cat": "자사뉴스",
+   "title": "대동, 올해 대양주 매출 334억원 기록…전년 대비 50% 증가",
+   "desc": "사진=대동 제공  대동이 올해 대양주 지역에서 전년 대비 50% 늘어난 334억원의 매출을 올렸다고 14일 밝혔다. 판매 대수는 전년보다 14% 증가했으며, 단가가 높은 중대형 트랙터 비중 확대가 평균 판매 단가를...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1435136",
+   "naver": "https://daily.hankooki.com/news/articleView.html?idxno=1435136",
+   "pub": "2026-12-14T11:20:00+09:00"
+  },
+  "1-8": {
+   "cat": "자사뉴스",
+   "title": "적자 이어진 대동…경영권 매각 나서",
+   "desc": "국내 최대 농기계 기업 대동의 최대주주 측이 경영권 매각을 추진하고 있습니다. 투자은행업계에 따르면... 대동은 2024년 451억 원, 지난해(2025년) 299억 원의 순손실을 기록한 데 이어 올해 3분기까지 누적 순손실이...",
+   "url": "https://www.tbc.co.kr/news/view?pno=20261214090827AE00091&id=214538",
+   "naver": "https://www.tbc.co.kr/news/view?pno=20261214090827AE00091&id=214538",
+   "pub": "2026-12-14T10:46:00+09:00"
+  },
+  "1-9": {
+   "cat": "자사뉴스",
+   "title": "대동, 북미 이어 대양주서 성장세...\"중대형 트랙터 판매 전략 성과\"",
+   "desc": "대동 중대형 트랙터 PX시리즈 [사진=대동] 대동이 중대형 트랙터 판매 확대에 힘입어 올해 대양주 지역 매출이 전년 대비 50% 증가한 334억원을 기록했다고 14일 밝혔습니다. 같은 기간 트랙터 판매 대수는 14% 증가했으며...",
+   "url": "http://www.paxetv.com/news/articleView.html?idxno=289346",
+   "naver": "http://www.paxetv.com/news/articleView.html?idxno=289346",
+   "pub": "2026-12-14T10:38:00+09:00"
+  },
+  "1-10": {
+   "cat": "자사뉴스",
+   "title": "[축산기자재 ICT를 입다] ⑥대동테크",
+   "desc": "전문기업 대동테크는 완전배합사료(TMR) 제조 기술에 정보통신기술(ICT) 기반의 장비 제어·모니터링 기술과 정밀 사양관리 서비스를 통해 한우 농가의 경쟁력 향상을 돕고 있다. # ICT 제어·모니터링 특허 확보 대동테크는...",
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333686",
+   "naver": "https://www.aflnews.co.kr/news/articleView.html?idxno=333686",
+   "pub": "2026-12-14T07:00:00+09:00"
+  },
+  "2-1": {
+   "cat": "경쟁사",
+   "title": "HD건설기계, CDP 기후변화 대응 평가 2년 연속 최고 등급",
+   "desc": "HD건설기계는 글로벌 지속가능경영 평가기관 CDP의 기후변화 대응 부문에서 온실가스 배출량 등 평가항목 전반에서 높은 점수를 받아 2년 연속 최고 등급인 'A'를 받았다고 13일 밝혔다. 올해 평가 대상 약...",
+   "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408500",
+   "naver": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408500",
+   "pub": "2026-12-13T21:04:00+09:00"
+  },
   "3-1": {
    "cat": "시장 동향",
-   "title": "농림분야 안전대책 이행률 91.6%…농기계 안전기준 높이고 취약농가 지...",
-   "desc": "농기계 안전기준을 강화하고 저수지·용배수로 등 농업기반시설의 추락 위험 요소를 정비하는 한편... 주요 성과로는 농기계 안전기준 강화와 농업기반시설 정비, 취약계층 보호 확대 등이 꼽힌다. 특히 농기계...",
-   "url": "https://www.news1.kr/economy/trend/6384423",
-   "naver": "https://n.news.naver.com/mnews/article/421/0009341898?sid=101",
-   "pub": "2026-12-13T11:00:00+09:00"
+   "title": "담양군, 농기계대리점 연합회와 농업인 지원책 논의",
+   "desc": "■ 지역 대리점 이용·소형 농기계 지원 확대 등 현장 건의 청취 ■ 농업인 수요 반영한 맞춤형 지원과 군비 확대 필요성 제기 담양군이 농업인의 농기계 구입 부담을 줄이고 실효성 있는 지원 방안을 마련하기 위해 지역...",
+   "url": "https://sports.donga.com/region/article/all/20261214/135197047/1",
+   "naver": "https://n.news.naver.com/mnews/article/382/0001310322?sid=102",
+   "pub": "2026-12-14T16:54:00+09:00"
   },
   "3-2": {
    "cat": "시장 동향",
-   "title": "구좌농협, 종합청사 신축공사 착공...경제사업장·농기계수리센터도 함...",
-   "desc": "이와 함께 부지면적 6706㎡, 연면적 2681㎡, 지상 2층 규모의 경제사업장과 농기계수리센터도 건립할... 구좌농협은 종합청사와 경제사업장, 농기계수리센터 건립을 통해 조합원 이용 편의와 농업인 지원 기능을 강화할...",
-   "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603761",
-   "naver": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603761",
-   "pub": "2026-12-13T09:52:00+09:00"
+   "title": "청도군, 2026년 농기계임대사업 평가 우수기관 선정",
+   "desc": "청도군은 14일 농림축산식품부의 ‘2026년 농기계임대사업 운영 평가’에서 청도군농업기술센터 농기계임대사업소가 우수 임대 사업소로 선정됐다고 밝혔다. 이번 평가는 사업 성과, 인력·조직 운영, 정책 참여 및...",
+   "url": "https://www.betanews.net/article/view/beta202612140159",
+   "naver": "https://www.betanews.net/article/view/beta202612140159",
+   "pub": "2026-12-14T16:28:00+09:00"
   },
   "3-3": {
    "cat": "시장 동향",
-   "title": "中 농기계 판매도 라이브 커머스 열풍",
-   "desc": "중국 농기계 제조업체들이 실시간 온라인 방송을 활용한 제품 홍보에 나서고 있다. 12일 신화통신에 따르면 중국 허베이성 런추시 거신좡촌의 농기계 제조업체가 전시장에서 라이브 방송을 통해 제품을 소개하는 등...",
-   "url": "https://www.the-today.com/news/articleView.html?idxno=94984",
-   "naver": "https://www.the-today.com/news/articleView.html?idxno=94984",
-   "pub": "2026-12-12T20:46:00+09:00"
+   "title": "청도군, 농기계임대사업 전국 우수 선정…농가 경영 부담 완화",
+   "desc": "청도군이 농기계 임대사업을 통해 농가의 경영 부담을 줄이고 농작업 효율을 높이는 등 지역 농업의 경쟁력 강화에 기여한 성과를 인정받았다.14일 청도군에 따르면 군 농업기술센터 농기계임대사업소가 농림축산식품부...",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005430",
+   "naver": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005430",
+   "pub": "2026-12-14T15:46:00+09:00"
   },
   "3-4": {
    "cat": "시장 동향",
-   "title": "경기도-GH, 내년 1월부터 건설기계 임대료·자재 납품대금 직접 지급",
-   "desc": "기호일보, KIHOILBO '경기도‧GH 건걸공사 대금체불 A‧E_ZERO' 예방 홍보물 경기도와 경기주택도시공사(GH)가 내년 1월부터 굴착기 등 건설기계 임대료와 건설자재 납품 대금을 발주처가 직접지급하는 제도를 시행한다. 13일...",
-   "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043970",
-   "naver": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043970",
-   "pub": "2026-12-13T13:58:00+09:00"
+   "title": "담양군, '지역 등록 대리점 이용·군비 확충'... 현장 중심 농기계 지원...",
+   "desc": "담양군(군수 박종원)이 지역 농업인의 실질적인 영농 비용 부담을 낮추고 고령화 시대에 발맞춘 현장 중심의 농기계 지원 정책을 구체화하기 위해 업계와 머리를 맞댔다고 14일 밝혔다. 담양군은 지난 11일 담양군 농기계대...",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=519579",
+   "naver": "https://www.newsworker.co.kr/news/articleView.html?idxno=519579",
+   "pub": "2026-12-14T15:40:00+09:00"
   },
   "3-5": {
    "cat": "시장 동향",
-   "title": "AI 덕에 건설기계 시장 고공행진…HD현대·두산 ‘미소’ [비즈360]",
-   "desc": "글로벌 건설기계 시장이 북미 인공지능(AI) 인프라 투자에 힘입어 내년은 물론 2030년까지 순항할 것이라는 분석이 나왔다. 국내 건설기계 투톱인 HD건설기계, 두산밥캣은 시장 회복에 미소를 짓고 있다. 13일 영국...",
-   "url": "https://biz.heraldcorp.com/article/10966976?ref=naver",
-   "naver": "https://n.news.naver.com/mnews/article/016/0002736194?sid=101",
-   "pub": "2026-12-13T06:01:00+09:00"
+   "title": "[포토뉴스] 홍천군, 농기계 임대사업 평가 '농림축산식품부장관상' 수상",
+   "desc": "뉴데일리 이상오 기자 = 뉴데일리 이상오",
+   "url": "https://gw.newdaily.co.kr/site/data/html/2026/12/14/2026121450269.html",
+   "naver": "https://gw.newdaily.co.kr/site/data/html/2026/12/14/2026121450269.html",
+   "pub": "2026-12-14T15:28:00+09:00"
+  },
+  "3-6": {
+   "cat": "시장 동향",
+   "title": "예산군, 임대농기계 24대 지역 농업인에 매각…영농비 부담 완화",
+   "desc": "예산군이 지역 농업인의 농기계 구입비 부담을 덜어주기 위해 농기계임대사업소에서 사용하던 농기계 14종 24대를 지역 농업인에게 공개입찰 방식으로 매각한다. 예산군농업기술센터는 내용연수가 지났거나 노후화로...",
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333717",
+   "naver": "https://www.aflnews.co.kr/news/articleView.html?idxno=333717",
+   "pub": "2026-12-14T14:58:00+09:00"
+  },
+  "3-7": {
+   "cat": "시장 동향",
+   "title": "홍천군, 농기계 임대 장관상 수상...농가 3곳 중 1곳 이용",
+   "desc": "홍천군 농기계 임대사업이 한 해 1만건 넘는 임대 실적을 앞세워 정부 평가에서 장관상을 받았다. 14일 홍천군에 따르면 2026년 농기계임대사업 담당자 워크숍이 이날 충북 청주 오스코에서 열린 가운데...",
+   "url": "https://www.fnnews.com/news/202612141351487108",
+   "naver": "https://n.news.naver.com/mnews/article/014/0005618842?sid=102",
+   "pub": "2026-12-14T14:46:00+09:00"
+  },
+  "3-8": {
+   "cat": "시장 동향",
+   "title": "홍천 농기계임대사업 장관상..현장 출동서비스는 덤.. 농업인들 호평",
+   "desc": "강원 홍천군은 14일 청주시 오스코에서 열린 농림축산식품부 주관 ‘전국 농기계임대사업 담당자 워크숍’... 홍천군은 관내 6개 농기계임대사업소를 운영하며 농업인의 농기계 구매 부담을 줄이고 적기 영농을...",
+   "url": "https://biz.heraldcorp.com/article/10968876?ref=naver",
+   "naver": "https://n.news.naver.com/mnews/article/016/0002736765?sid=101",
+   "pub": "2026-12-14T14:45:00+09:00"
+  },
+  "3-9": {
+   "cat": "시장 동향",
+   "title": "담양군, 영세·고령농 위한 소형 농기계 지원 확대 검토",
+   "desc": "영세농과 고령농의 농작업 부담을 덜기 위해 소형 농기계 구입비 지원을 확대해야 한다는 목소리가 담양에서 나왔다. 농가마다 필요한 농기계가 다른 만큼 농업인의 수요를 반영한 맞춤형 지원에 더 많은 예산을 투입해야...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3457331",
+   "naver": "https://www.newscj.com/news/articleView.html?idxno=3457331",
+   "pub": "2026-12-14T14:02:00+09:00"
+  },
+  "3-10": {
+   "cat": "시장 동향",
+   "title": "농기계 오가는 태양광 발전시설, 농작업 중 전기배선 보호 기준 마련 추...",
+   "desc": "국내에서는 농기계의 이동과 작물 재배를 고려한 영농형 태양광 실증 연구가 진행돼 왔다. 농림축산식품부가 지난해 10월 공개한 충북 청주시 청원구 오창읍 영농형 태양광 실증단지는 트랙터를 이용한 농작업을 고려해...",
+   "url": "https://www.dailyt.co.kr/article/view/dlt202612140003",
+   "naver": "https://www.dailyt.co.kr/article/view/dlt202612140003",
+   "pub": "2026-12-14T11:58:00+09:00"
   },
   "4-1": {
    "cat": "스마트농업&기후위기",
-   "title": "[촉석루] 스마트팜의 미래는 ‘중앙집중 방식’에 있다- 민경우(경남도...",
-   "desc": "밀양의 임대형 스마트팜을 운영하는 청년농의 가장 큰 고민은 바로 난방비다. 꾸준한 교육을 받고 온실을... 우리 임대형 스마트팜도 ‘중앙집중’을 준비해야 한다. 무엇을 기를지는 농민이 정하고, 농가 혼자 갖추기...",
-   "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557367",
-   "naver": "https://www.knnews.co.kr/news/articleView.php?idxno=1557367",
-   "pub": "2026-12-13T19:22:00+09:00"
+   "title": "전남광주 북구, '스마트팜·어르신 헬스케어 센터' 개소",
+   "desc": "이로운넷 = 장철수 기자 전남광주통합특별시 북구(구청장 신수정)가 스마트팜과 어르신 건강관리 기능을 결합한 '스마트팜·어르신 헬스케어 센터'를 열고 본격 운영에 들어갔다. 13일 북구에 따르면 지난 11일 두암동...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=98795",
+   "naver": "https://www.eroun.net/news/articleView.html?idxno=98795",
+   "pub": "2026-12-14T16:36:00+09:00"
   },
   "4-2": {
    "cat": "스마트농업&기후위기",
-   "title": "광주 북구, 스마트팜으로 취약계층 건강 돌본다…먹거리 복지 확대",
-   "desc": "가운데 '스마트팜·어르신 헬스케어 센터' 개소식을 개최했다고 13일 밝혔다. 전남광주통합특별시 북구 제공 전남광주통합특별시 북구가 도시형 스마트팜을 기반으로 취약계층의 먹거리 복지와 어르신 건강관리를...",
-   "url": "https://www.joongangenews.com/news/articleView.html?idxno=570781",
-   "naver": "https://www.joongangenews.com/news/articleView.html?idxno=570781",
-   "pub": "2026-12-13T18:52:00+09:00"
+   "title": "한정수 도의원 \"전북 '기후위기·식량안보 중심으로\"",
+   "desc": "전북의 미래를 위해서는 '기후위기와 식량안보' 중심의 발전 전략 재정립이 필요하다는 목소리다. 전북특별자치도의회 한정수 의원(익산4)은 14일 열린 제433회 정례회 5분 자유발언을 통해 기후위기와 식량안보...",
+   "url": "https://www.newsis.com/view/NISX20261214_0003907838",
+   "naver": "https://n.news.naver.com/mnews/article/003/0014382444?sid=102",
+   "pub": "2026-12-14T16:36:00+09:00"
   },
   "4-3": {
    "cat": "스마트농업&기후위기",
-   "title": "[순천시] 손훈모 시장, 낙안면 스마트팜 방문 간담회…14일부터 통합돌...",
-   "desc": "손훈모 순천시장은 스마트팜을 방문해 청년 농업인들의 현장 애로사항을 청취했으며 순천시는 14일부터... 청년 농업인 현장 간담회…영농 정착 및 성장 단계별 지원 손훈모 순천시장은 10일 낙안면 스마트팜을 방문해...",
-   "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2412790",
-   "naver": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2412790",
-   "pub": "2026-12-13T18:16:00+09:00"
+   "title": "K-스마트팜, 해외 실증 바탕으로 260만 달러 수출 성과",
+   "desc": "국내 스마트팜 기업들이 해외 현장 실증을 바탕으로 약 260만 달러의 수출 성과를 거뒀습니다. 농림축산식품부가 주최하고 한국농업기술진흥원이 주관한 스마트팜 해외 실증지원사업 성과보고회와 수출계약식이 지난 11일...",
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124664",
+   "naver": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124664",
+   "pub": "2026-12-14T15:44:00+09:00"
   },
   "4-4": {
    "cat": "스마트농업&기후위기",
-   "title": "북구, 스마트팜 기술 접목 ‘헬스케어 센터’ 오픈",
-   "desc": "광주 북구가 취약계층 어르신들의 건강 증진을 돕기 위해 스마트팜 기술을 접목한 헬스케어 센터를 조성했다. 북구는 최근 두암주공 4단지에서 ‘스마트팜·어르신 헬스케어 센터’ 개소식을 열었다고 13일 밝혔다....",
-   "url": "http://www.jndn.com/article.php?aid=1797152277444883005",
-   "naver": "http://www.jndn.com/article.php?aid=1797152277444883005",
-   "pub": "2026-12-13T18:02:00+09:00"
+   "title": "연암대 강태영·박경원 씨, 스마트농업 교육·기술 확산 공로 농림축산...",
+   "desc": "두 학생은 농축산 현장 경험과 전문성을 토대로 청년농업인의 역량 강화와 스마트농업 기술 확산에 기여한 성과를 인정받았다. 강태영 씨는 지난 2일 농림축산식품부와 농림수산식품교육문화정보원이 개최한 '2026년...",
+   "url": "https://news.unn.net/news/articleView.html?idxno=602451",
+   "naver": "https://news.unn.net/news/articleView.html?idxno=602451",
+   "pub": "2026-12-14T15:30:00+09:00"
   },
   "4-5": {
    "cat": "스마트농업&기후위기",
-   "title": "서진비에스, 인도네시아에 780억원대 'K-스마트팜' 수출한다",
-   "desc": "전북의 스마트팜 기술과 기자재가 인도네시아 대형 농업단지에 수출된다. 단순한 온실 시공을 넘어 도내... 11일 ㈜서진비에스(대표 김동명)는 인도네시아 마하드 알자이툰과 한국형 스마트팜 수출 사업을 추진하고...",
-   "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452154",
-   "naver": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452154",
-   "pub": "2026-12-13T17:00:00+09:00"
+   "title": "제주 '기후위기' 직격탄...우박 누적 피해 \"끝난 게 아니야\"",
+   "desc": "올 한 해, 제주 농업이 기후위기의 직격탄을 맞고 있다. 여름에는 연이은 폭염과 가뭄으로, 가을부터 겨울까지 이어진 장마에 이어 골프공만한 우박피해까지 제주 농업이 기후재난이라는 말이 나올 만큼 농어업 현장의...",
+   "url": "https://www.newsjeju.net/news/articleView.html?idxno=429799",
+   "naver": "https://www.newsjeju.net/news/articleView.html?idxno=429799",
+   "pub": "2026-12-14T15:16:00+09:00"
   },
   "4-6": {
    "cat": "스마트농업&기후위기",
-   "title": "화분에 주렁주렁 매달린 바나나···기후위기 농촌의 새로운 실험",
-   "desc": "기후위기로 농작물 피해가 반복되자 새로운 소득 작물을 발굴하고 작물이 자라는 환경까지 직접 관리하기 위한 실험이 성과를 거둔 것이다. 전남광주는 올해도 이상저온과 우박, 폭염, 가뭄, 잦은 비 등 각종 기상재해로...",
-   "url": "https://www.khan.co.kr/article/202612131503001",
-   "naver": "https://n.news.naver.com/mnews/article/032/0003488652?sid=102",
-   "pub": "2026-12-13T15:03:00+09:00"
+   "title": "밀양시, 1인 가구 소비 트렌드 겨냥한 미니오이 스마트팜 첫 수확",
+   "desc": "밀양시는 최근 증가하는 1인 가구와 소량·간편 소비 트렌드에 대응하기 위해 농업기술센터 내 스마트팜... 대응하고, 스마트팜 재배시설과 연계해 새로운 부가가치를 창출할 신소득 작물을 발굴하기 위해 추진됐다....",
+   "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557401",
+   "naver": "https://www.knnews.co.kr/news/articleView.php?idxno=1557401",
+   "pub": "2026-12-14T14:12:00+09:00"
   },
   "4-7": {
    "cat": "스마트농업&기후위기",
-   "title": "전남광주 북구, 스마트팜·어르신 헬스케어 센터 개소…건강 돌봄·소상...",
-   "desc": "전남광주통합특별시 북구가 스마트팜 기술을 활용해 취약계층 건강관리와 식생활 지원에 나섰다. 13일 북구에 따르면 지난 11일 두암동 두암주공4단지에서 '스마트팜·어르신 헬스케어 센터' 개소식을 열었다. 센터는...",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97469",
-   "naver": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97469",
-   "pub": "2026-12-13T14:16:00+09:00"
+   "title": "밀양시, 청년농촌 보금자리·지역특화 임대형 스마트팜 준공",
+   "desc": "임대형 스마트팜을 준공했다고 14일 밝혔다. 청년농촌 보금자리 사업은 지난 2022년에 선정돼 95억 원을... 지역특화 임대형 스마트팜은 2023년에 선정돼 240억 원을 투입해 4㏊ 규모의 온실 2개 동을 조성했다. 이곳에서는...",
+   "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557403",
+   "naver": "https://www.knnews.co.kr/news/articleView.php?idxno=1557403",
+   "pub": "2026-12-14T14:12:00+09:00"
   },
   "4-8": {
    "cat": "스마트농업&기후위기",
-   "title": "농식품부, 제2회 스마트농업관리사 최종 24명 합격 확정",
-   "desc": "스마트농업 전문 인력을 양성하기 위한 국가전문자격인 스마트농업관리사 2회 시험에서 24명이 최종 합격했다. 관련 기술사 자격을 보유하고 전문 교육과정을 이수한 12명까지 포함하면 자격 발급 대상자는 모두...",
-   "url": "https://www.kyeonggi.com/article/20261213580070",
-   "naver": "https://n.news.naver.com/mnews/article/666/0000136364?sid=101",
-   "pub": "2026-12-13T13:46:00+09:00"
+   "title": "포항 죽장 사과, 스마트팜에서 소비자 식탁까지…와이낫 이보아 상무, ...",
+   "desc": "실용형 노지스마트팜 구축…이상기후·농촌 인력난 대응 스마트팜 도입 첫해 사과 수확…산지 직거래 판로 개척 경북 과수농가 대상 생산·유통 연계 사업 확대 추진 이로운넷 = 황지혜 기자 포항시 소재 스마트팜 설계...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=98880",
+   "naver": "https://www.eroun.net/news/articleView.html?idxno=98880",
+   "pub": "2026-12-14T14:06:00+09:00"
   },
   "4-9": {
    "cat": "스마트농업&기후위기",
-   "title": "스마트농업관리사 36명 새로 나온다…스마트팜 컨설턴트·공무원 채용 ...",
-   "desc": "스마트농업 국가전문자격인 스마트농업관리사가 36명 새로 배출된다. 정부는 자격 소지자를 스마트팜 정책사업 컨설턴트와 공공부문 채용에서 우대하고 있다. 농림축산식품부는 지난 10월 치른 2회 스마트농업관리사...",
-   "url": "https://www.sentv.co.kr/article/view/sentv202612130019",
-   "naver": "https://www.sentv.co.kr/article/view/sentv202612130019",
-   "pub": "2026-12-13T11:16:00+09:00"
+   "title": "20년간 격년결실로 감귤 품질 높이고…스마트팜 기술 보급 앞장",
+   "desc": "20년 넘게 격년결실 재배기술을 이어오며 감귤 생산성과 품질을 높인 농업인과 제주형 스마트팜 기술을... 적합한 스마트팜 시스템을 구축하고 농가 보급에 힘써왔다. 펜히터와 천장 시스템 등 57가지 자동화·원격제어...",
+   "url": "http://www.jejunews.com/news/articleView.html?idxno=2229418",
+   "naver": "http://www.jejunews.com/news/articleView.html?idxno=2229418",
+   "pub": "2026-12-14T14:00:00+09:00"
   },
   "4-10": {
    "cat": "스마트농업&기후위기",
-   "title": "7급 공무원 경력채용 때도 우대⋯‘스마트농업관리사’ 36명 더 나온다",
-   "desc": "이투데이=세종=노승길 기자 | 관련 학위·자격증 없어도 스마트농업 경력 5년이면 관리사 시험 응시 가능 제2회 시험 원예 18명·축산 6명 합격⋯전문교육 마친 기술사 12명도 발급 대상 스마트팜에서 모은 데이터로 농가의...",
-   "url": "https://www.etoday.co.kr/news/view/2660116",
-   "naver": "https://www.etoday.co.kr/news/view/2660116",
-   "pub": "2026-12-13T11:02:00+09:00"
+   "title": "제주대학교 앵커사업단, 몽골과 스마트농업 교류 넓힌다",
+   "desc": "제주대학교 앵커사업단(단장 오욱)과 스마트팜학부 원예과학전공은 지난 8일 제주대 감귤화훼과학기술센터에서 '한·몽골 스마트팜(Smart Farm)의 현주소' 농업기술 세미나를 열어 몽골 대학 교수진과 스마트농업 기술을...",
+   "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403377",
+   "naver": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403377",
+   "pub": "2026-12-14T13:42:00+09:00"
   },
   "5-1": {
    "cat": "농업정책",
-   "title": "충북 농촌인력 지원정책 전국 1위…농식품부 경진대회 2관왕",
-   "desc": "충북의 농촌인력 지원정책이 정부 주관 평가에서 2개 부문 대상을 차지했다. 13일 도에 따르면 농림축산식품부가 주관한 '2026년 농촌인력중개센터 및 도농인력이음 우수시책 발굴 대회'에서 도농인력이음 부문에서 충북도...",
-   "url": "http://www.cctimes.kr/news/articleView.html?idxno=942089",
-   "naver": "http://www.cctimes.kr/news/articleView.html?idxno=942089",
-   "pub": "2026-12-13T19:34:00+09:00"
+   "title": "농식품부, 겨울철 농업재해 상황점검 회의",
+   "desc": "김종구 농림축산식품부 차관이 14일 오후 세종시 정부세종청사에서 겨울철 농업재해 상황점검 회의를 하고 있다. 2026.12.14. dahora83@newsis.com",
+   "url": "https://www.newsis.com/view/NISI20261214_0021567990",
+   "naver": "https://n.news.naver.com/mnews/article/003/0014382410?sid=100",
+   "pub": "2026-12-14T16:33:00+09:00"
   },
   "5-2": {
    "cat": "농업정책",
-   "title": "제주도·농식품부, 우박 피해 농가 지원 협력",
-   "desc": "지난 11일 위성곤 제주도지사와 송미령 농림축산식품부 장관이 서귀포시 표선면 가시리 월동무 농가에서 우박 피해 상황을 점검하고 있다. 사진 제공=제주도 제주특별자치도와 농림축산식품부가 최근 서귀포시 지역...",
-   "url": "http://www.samdailbo.com/news/articleView.html?idxno=273851",
-   "naver": "http://www.samdailbo.com/news/articleView.html?idxno=273851",
-   "pub": "2026-12-13T17:26:00+09:00"
+   "title": "발언하는 김종구 농식품부 차관",
+   "desc": "김종구 농림축산식품부 차관이 14일 오후 세종시 정부세종청사에서 열린 겨울철 농업재해 상황점검 회의에서 발언하고 있다. 2026.12.14. dahora83@newsis.com",
+   "url": "https://www.newsis.com/view/NISI20261214_0021567995",
+   "naver": "https://n.news.naver.com/mnews/article/003/0014382415?sid=100",
+   "pub": "2026-12-14T16:33:00+09:00"
   },
   "5-3": {
    "cat": "농업정책",
-   "title": "농식품부, 공동영농 30개소 신규 육성",
-   "desc": "농식품부는 2030년까지 공동영농법인 100개소 이상을 육성한다는 계획이다. 사업 시행 첫해인 2026년에는... 농식품부는 시설과 장비 지원에 그치지 않고 공동영농 경영체의 운영 역량을 강화하는 데도 힘을 쏟는다....",
-   "url": "https://www.farmnmarket.com/news/article.html?no=29063",
-   "naver": "https://www.farmnmarket.com/news/article.html?no=29063",
-   "pub": "2026-12-13T15:48:00+09:00"
+   "title": "태양광 전기와 열로 딸기 온실 냉난방… 농진청, PVT 기술 실증",
+   "desc": "농진청은 같은 면적의 일반 태양광 패널과 비슷한 양의 전기를 생산하면서 전기 출력의 약 2.5배에... 농진청은 PVT에 10마력급 공기열 히트펌프와 냉난방 축열조, 태양열 축열조를 연결했다. 여름에는 PVT에서 생산한...",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91470",
+   "naver": "https://www.industrynews.co.kr/news/articleView.html?idxno=91470",
+   "pub": "2026-12-14T16:12:00+09:00"
   },
   "5-4": {
    "cat": "농업정책",
-   "title": "제주산 조사료, 농식품부 장관상 수상",
-   "desc": "'2026년 전국 사료작물 품질경연대회'에서 제이케이 영농조합법인이 농림축산식품부 장관상을 수상했다. 제주에서 사료작물 관련 분야로 장관상을 받은 것은 이번이 처음이다. 이번 수상은 2025년 제주 최초로 조사료...",
-   "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407704",
-   "naver": "https://www.jejumaeil.net/news/articleView.html?idxno=407704",
-   "pub": "2026-12-13T13:44:00+09:00"
+   "title": "농진청, 고항산화 검정콩 '소만' 상용화 성공",
+   "desc": "14일 농진청에 따르면 '소만'은 국산 콩 품종 가운데 폴리페놀 함량이 가장 높은 품종이다. 100g당 총 폴리페놀은 399mgGAE으로 소청자(301mgGAE), 청자5호(256mgGAE) 등을 웃돈다. 항산화 활성도 병아리콩과 렌틸콩보다 각각 2배...",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=819713",
+   "naver": "http://www.jeollailbo.com/news/articleView.html?idxno=819713",
+   "pub": "2026-12-14T16:00:00+09:00"
   },
   "5-5": {
    "cat": "농업정책",
-   "title": "농식품부, 농림 분야 안전대책 과제 91.6% 이행…농업안전 전담 조직 신...",
-   "desc": "농식품부는 지난 6월 발표한 ‘농림 분야 안전관리 종합대책’의 이행 상황을 점검한 결과, 전체 60개 과제 가운데 55개(91.6%) 목표를 달성했거나 정상 추진 중이라고 13일 밝혔다. 구체적으로 농식품부는 26개 과제(43.3%)의...",
-   "url": "https://www.kyeonggi.com/article/20261213580058",
-   "naver": "https://n.news.naver.com/mnews/article/666/0000136356?sid=101",
-   "pub": "2026-12-13T13:27:00+09:00"
+   "title": "한우 사료비 줄이는 비결은 '맞춤 배합'…농진청, AI 활용 기술도 확산",
+   "desc": "농진청 국립축산과학원과 우보천리, 한우자조금관리위원회, TMR 연구회가 공동 주최했으며, 한우 명인... 농진청은 이번 토론회에서 공유된 우수 농가 사례와 현장 의견을 향후 연구과제에 반영할 계획이다. AI 서비스...",
+   "url": "https://www.news1.kr/economy/trend/6386227",
+   "naver": "https://n.news.naver.com/mnews/article/421/0009344137?sid=101",
+   "pub": "2026-12-14T15:51:00+09:00"
   },
   "5-6": {
    "cat": "농업정책",
-   "title": "제이케이 영농조합법인 '사료작물 경연' 농식품부 장관상",
-   "desc": "제주시는 최근 농림축산식품부가 주최하고 농협경제지주와 국립축산과학원이 주관한 '2026년 전국 사료작물 품질 경연대회'에서 제이케이 영농조합법인(대표 박재완)이 농림축산식품부 장관상을 수상했다고 13일 밝혔다....",
-   "url": "http://www.samdailbo.com/news/articleView.html?idxno=273811",
-   "naver": "http://www.samdailbo.com/news/articleView.html?idxno=273811",
-   "pub": "2026-12-13T13:24:00+09:00"
+   "title": "농식품부, 외국인 인플루언서 20명 해단식... 농촌콘텐츠 540만뷰 성과",
+   "desc": "[농림축산식품부] 이날 해단식에는 전한영 농식품부 농촌정책국장과 서포터즈가 참석해 연간 활동 보고와 수료증 수여, 우수 활동자 시상, 대표 콘텐츠 사례 발표 등을 진행했다. 전체 20명 중 활동 기준을 채운 18명이...",
+   "url": "http://www.newskr.kr/news/articleView.html?idxno=108863",
+   "naver": "http://www.newskr.kr/news/articleView.html?idxno=108863",
+   "pub": "2026-12-14T15:40:00+09:00"
   },
   "5-7": {
    "cat": "농업정책",
-   "title": "함양군 공공형 계절근로자 사업, 농식품부 평가 최우수상 수상",
-   "desc": "경남 함양군이 외국인 계절근로자를 활용한 농촌 인력 지원체계의 성과를 인정받아 전국 우수사례 평가에서 최우수상을 받았다. 함양군은 지난 11일 정부세종컨벤션센터에서 열린 '2026년 농촌인력중개센터 및...",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094438",
-   "naver": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094438",
-   "pub": "2026-12-13T13:08:00+09:00"
+   "title": "제천시 농촌인력중개센터, 농식품부 장관상 '대상' 수상",
+   "desc": "［동양일보 장승주］ 2026년 '농촌인력중개센터 우수기관 시상식'에서 제천시 농촌인력중개센터가 농촌형 부문 대상을 수상하고 기념촬영을 하고 있다. 제천시는 정부세종컨벤션센터에서 열린 2026년 '농촌인력중개센터...",
+   "url": "https://www.dynews.co.kr/news/articleView.html?idxno=878333",
+   "naver": "https://www.dynews.co.kr/news/articleView.html?idxno=878333",
+   "pub": "2026-12-14T15:15:00+09:00"
   },
   "5-8": {
    "cat": "농업정책",
-   "title": "송미령 농식품부 장관, 미국·페루 방문…K푸드 수출 확대 모색",
-   "desc": "농식품부는 송 장관이 오는 14~17일 나흘 동안 미국 뉴욕과 페루 리마를 찾아 수출 확대 전략을 논의하고 양국 간 농업협력 방안을 모색한다고 13일 밝혔다. 우선 뉴욕에서는 ‘K푸드 수출기획단’ 행사에 참석해 미주 지역...",
-   "url": "https://www.kyeonggi.com/article/20261213580054",
-   "naver": "https://n.news.naver.com/mnews/article/666/0000136352?sid=101",
-   "pub": "2026-12-13T13:03:00+09:00"
+   "title": "잦은 비로 아주심기 늦어져…농진청 \"'땅속배수'로 물 빠짐 챙겨야\"",
+   "desc": "늦가을부터 초겨울까지 이어진 잦은 비로 파종·아주심기(정식)가 늦어지고 있다. 올해 10월 하순과 11월 중순에 비가 집중됐고, 12월 들어서도 비가 이어지고 있다. 이 때문에 예년에는 11월 말이면 대부분 마쳤던 밀, 보리...",
+   "url": "https://www.newsgn.com/news/articleView.html?idxno=591845",
+   "naver": "https://www.newsgn.com/news/articleView.html?idxno=591845",
+   "pub": "2026-12-14T14:40:00+09:00"
   },
   "5-9": {
    "cat": "농업정책",
-   "title": "강원 인제·충북 괴산…농식품부, 농촌공간정비사업 대상 14곳 선정",
-   "desc": "전한영 농식품부 농촌정책국장은 “농촌공간정비사업은 농촌 공간의 재생으로 주민 삶의 질을 높이고 공간의 가치를 되살리는 핵심 사업”이라며 “앞으로도 농촌공간의 체계적인 관리와 재생을 통해 살기 좋은 농촌이...",
-   "url": "https://www.dt.co.kr/article/12100317?ref=naver",
-   "naver": "https://n.news.naver.com/mnews/article/029/0003064185?sid=101",
-   "pub": "2026-12-13T11:52:00+09:00"
+   "title": "농진청, 동결 유전자원 관리 안전성 한 차원 끌어올려",
+   "desc": "김순자 농진청 가축유전자원센터장은 \"동결 유전자원은 한 번 소실되면 복원이 불가능한 국가 핵심 자산\"이라며 \"정밀 이상 감지 기술을 현장에 안착시켜 가축 유전자원 보존의 무결성을 확보하겠다\"고 밝혔다.",
+   "url": "http://www.amnews.co.kr/news/articleView.html?idxno=76180",
+   "naver": "http://www.amnews.co.kr/news/articleView.html?idxno=76180",
+   "pub": "2026-12-14T11:40:00+09:00"
   },
   "5-10": {
    "cat": "농업정책",
-   "title": "농진청, 지역특화작목 연구성과 빛났다",
-   "desc": "표고·수박 신품종 성과…2030년 생산액 13조 원 목표 지역의 농업 자원을 기반으로 개발한 신품종과 재배기술이 생산비 절감은 물론 수출시장 개척과 기능성 소재 산업으로 이어지고 있다. 지역특화작목 연구개발의...",
-   "url": "https://www.farmnmarket.com/news/article.html?no=29065",
-   "naver": "https://www.farmnmarket.com/news/article.html?no=29065",
-   "pub": "2026-12-13T11:14:00+09:00"
+   "title": "농진청 개발 고항산화 검정콩 산업화…민간과 협업",
+   "desc": "농진청에 따르면 소만은 국산 콩 품종 중 주요 항산화 성분인 폴리페놀의 함량이 가장 많다. 세포·동물실험에서도 소만의 추출물이 암세포 증식과 종양 성장을 억제하는 효과가 있음을 확인한 바 있다고 농진청은...",
+   "url": "https://www.yna.co.kr/view/AKR20261214079200055?input=1195m",
+   "naver": "https://n.news.naver.com/mnews/article/001/0016497315?sid=102",
+   "pub": "2026-12-14T11:25:00+09:00"
   },
   "6-1": {
    "cat": "로봇&모빌리티",
-   "title": "눈 맞추고 표정 짓는 LGD 로봇용 OLED, CES서 세계 첫 공개",
-   "desc": "LG디스플레이(034220)가 사람의 얼굴을 닮은 외형에 섬세한 표정 변화까지 구현한 휴머노이드(인간형 로봇) 전용 디스플레이를 선보인다. 차량용 디스플레이 사업에서 축적한 기술력을 바탕으로 인간과 로봇 간...",
-   "url": "https://www.sedaily.com/article/20126147?ref=naver",
-   "naver": "https://n.news.naver.com/mnews/article/011/0004692363?sid=101",
-   "pub": "2026-12-13T18:50:00+09:00"
+   "title": "GS건설-한진, 아파트단지서 휴머노이드 로봇 배송 실증",
+   "desc": "GS건설과 한진은 지난 11일 경기 용인시 GS건설 PoC(사전검증)센터에서 '미래 공동주택 로봇 물류 혁신 및... 우선 양사는 아파트 단지 내 배송 거점에서 개별 세대 현관 앞까지 로봇이 택배 물품을 전달하는 배송 서비스의...",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003324",
+   "naver": "https://it.chosun.com/news/articleView.html?idxno=3000000003324",
+   "pub": "2026-12-14T16:50:00+09:00"
   },
   "6-2": {
    "cat": "로봇&모빌리티",
-   "title": "통신망이 AI 로봇 두뇌로…이통3사 ‘6G’ 핵심기술 성과 공개",
-   "desc": "- SKT, 산업안전 순찰로봇서비스 - KT, 전국 인프라 ‘초연결 AI엣지’ - LGU+, 네트워크 장애 자율대응 데이터를 주고받는 ‘파이프’에 머물렀던 이동통신망이 AI 연산을 직접 수행하며 로봇과 자율주행차의...",
-   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.22016004231",
-   "naver": "https://n.news.naver.com/mnews/article/658/0000163821?sid=101",
-   "pub": "2026-12-13T18:49:00+09:00"
+   "title": "LG전자, 로봇 상용화 진일보...피지컬 AI 기술 글로벌 안전 인증 획득",
+   "desc": "산업용 로봇(Manufacturing Process Specialized Robots)에 적용하는 VLA(Vision- Language-Action, 시각언어행동) 기술과 이를 개발·운영하는 프로세스에 대 한 글로벌 안전 인증(UL 3115)을 획득했다. 로봇에 적용하는 피지컬 AI...",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=245947",
+   "naver": "https://www.ngonews.kr/news/articleView.html?idxno=245947",
+   "pub": "2026-12-14T16:50:00+09:00"
   },
   "6-3": {
    "cat": "로봇&모빌리티",
-   "title": "삼성전자, 에이전틱AI·로봇 승부수",
-   "desc": "삼성전자 디바이스경험(DX) 부문의 3대 미래 신성장 사업인 로봇, 공조, 메디텍(의료기술)의 구체적인 육성... 휴머노이드 로봇에 대한 막바지 점검이 이뤄질 것으로 예상된다. 삼성전자는 내년 CES에서 자체 개발한...",
-   "url": "https://www.fnnews.com/news/202612131836163331",
-   "naver": "https://n.news.naver.com/mnews/article/014/0005618401?sid=101",
-   "pub": "2026-12-13T18:37:00+09:00"
+   "title": "가전쇼에서 로봇쇼로…미국 CES에서 한·미·중 로봇 경쟁 열린다",
+   "desc": "내년 1월 6~9일 미국 라스베가스에서 열리는 세계 최대 정보통신(IT) 전시회인 국제전자제품박람회(CES)가 로봇 경쟁의 장이 될 것이란 전망이다. 휴머노이드 로봇 기술 개발에 박차를 가하는 미국과 중국 기업들이...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03345606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "naver": "https://n.news.naver.com/mnews/article/018/0006425125?sid=101",
+   "pub": "2026-12-14T16:43:00+09:00"
   },
   "6-4": {
    "cat": "로봇&모빌리티",
-   "title": "로봇 이질감 줄인 '리얼 페이스'.. LG디스플레이, CES 2027 출격",
-   "desc": "바탕으로 로봇 등 미래 모빌리티 시장 공략에 나서겠다는 전략이다. LG디스플레이가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 정보기술(IT)·가전 전시회 'CES 2027'에서 로봇용 디스플레이 솔루션 '리얼 페이스...",
-   "url": "https://www.fnnews.com/news/202612131836175991",
-   "naver": "https://n.news.naver.com/mnews/article/014/0005618402?sid=101",
-   "pub": "2026-12-13T18:37:00+09:00"
+   "title": "피지컬AI 시대 대비… 인천 로봇산업 ‘다음 단계’ 모색",
+   "desc": "인천=지건태 기자 인천시가 피지컬 인공지능(AI) 시대에 맞춰 인천로봇랜드를 중심으로 로봇산업 거점을 조성하는 데 나섰다. 시는 14일 서해구 청라 로봇타워 다목적홀에서 ‘2026 인천 로봇산업 컨퍼런스’를 열었다....",
+   "url": "https://www.munhwa.com/article/11638605?ref=naver",
+   "naver": "https://n.news.naver.com/mnews/article/021/0002839947?sid=102",
+   "pub": "2026-12-14T16:41:00+09:00"
   },
   "6-5": {
    "cat": "로봇&모빌리티",
-   "title": "빚투 몰린 로봇주…코스닥 신용융자 증가종목 1~3위 싹쓸이",
-   "desc": "12월 코스닥 신용거래융자 잔고 증가 상위 3개 종목이 모두 로봇 관련주로 나타났다. 휴머노이드 양산 기대가 커지면서 액추에이터 등 핵심 부품 수요와 관련 공급망이 확대될 것이라는 기대감이 로봇주에 대한...",
-   "url": "https://www.fnnews.com/news/202612131831022163",
-   "naver": "https://n.news.naver.com/mnews/article/014/0005618395?sid=101",
-   "pub": "2026-12-13T18:32:00+09:00"
+   "title": "LG전자, 로봇 움직임 만드는 AI로 'UL 3115' 안전 인증",
+   "desc": "LG전자가 산업용 로봇의 움직임을 생성하는 인공지능(AI) 기술과 개발·운영 절차에 대해 글로벌 인증기관 UL 솔루션즈의 안전 인증 'UL 3115'를 받았다고 14일 밝혔다. LG전자에 따르면 로봇에 적용하는 피지컬 AI 기술로...",
+   "url": "https://www.newsinside.kr/news/articleView.html?idxno=5071578",
+   "naver": "https://www.newsinside.kr/news/articleView.html?idxno=5071578",
+   "pub": "2026-12-14T16:36:00+09:00"
   },
   "6-6": {
    "cat": "로봇&모빌리티",
-   "title": "차량 넘어 로봇 얼굴까지…LG디스플레이, ‘CES 2027’서 미래 모빌리티...",
-   "desc": "앞세워 로봇 시장 공략에 나선다. LG디스플레이는 내년 1월 미국 라스베이거스에서 열리는 세계 최대... 구현해 로봇 특유의 이질감을 줄인 것이 특징이다. 로봇의 얼굴은 인간과 로봇 간 감정 교류와 신뢰 형성에...",
-   "url": "https://www.sportsseoul.com/news/read/1656235?ref=naver",
-   "naver": "https://n.news.naver.com/mnews/article/468/0001287393?sid=105",
-   "pub": "2026-12-13T17:27:00+09:00"
+   "title": "한진-GS건설, 무인 로봇 배송 업무협약···'자이(XI)' 단지 무인 배송",
+   "desc": "나르는 로봇 배송을 추진한다. 양사는 2027년 3월부터 실제 입주민이 거주하는 단지에서 3개월간 시범 운영할 계획이다. 한진은 지난 11일 경기도 용인시 GS건설 기술검증센터에서 '미래 공동주택 로봇 배송 물류 혁신 및...",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=269882",
+   "naver": "http://www.finomy.com/news/articleView.html?idxno=269882",
+   "pub": "2026-12-14T16:34:00+09:00"
   },
   "6-7": {
    "cat": "로봇&모빌리티",
-   "title": "네 발로 걷는 로봇이 컨테이너 점검… 항만에 들어온 피지컬 AI",
-   "desc": "네 발로 걷는 로봇이 항만에서 무인운반차량의 이상 여부를 살피고 컨테이너 봉인 장치와 냉동컨테이너를... 해진공의 AI 전환(AX) 협력사인 LG CNS는 실제 항만 현장에 사족보행 로봇을 투입해 무인운반차량(AGV)의 이상...",
-   "url": "https://www.kmib.co.kr/article/20261213501156",
-   "naver": "https://n.news.naver.com/mnews/article/005/0001890920?sid=102",
-   "pub": "2026-12-13T17:07:00+09:00"
+   "title": "LG 클로이드 ‘AI 두뇌’ 안전성 공인…로봇 상용화 탄력",
+   "desc": "(066570)가 로봇이 눈으로 보고 명령을 이해해 움직이도록 하는 피지컬 인공지능(AI) 기술로 글로벌 안전 인증을 받았습니다. 미국 공장에서 기술검증 중인 ‘LG 클로이드’의 데이터를 바탕으로, 국내외 로봇 기업...",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1324106&inflow=N",
+   "naver": "http://www.newstomato.com/ReadNews.aspx?no=1324106&inflow=N",
+   "pub": "2026-12-14T16:34:00+09:00"
   },
   "6-8": {
    "cat": "로봇&모빌리티",
-   "title": "조현일 경산시장, 로봇·미래차 등 4대 산업에 AI 전환 추진",
-   "desc": "경산시가 인공지능 전환(AX) 시대를 맞아 첨단로봇과 미래모빌리티 등 4대 핵심 산업을 중심으로 미래산업... 이를 바탕으로 시는 △첨단로봇·미래모빌리티 △인공지능(AI)·소프트웨어(SW) △바이오·뷰티 △정보통신산업...",
-   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094051",
-   "naver": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094051",
-   "pub": "2026-12-13T16:58:00+09:00"
+   "title": "삼성 파운드리 ‘8나노 승부수’…로봇칩 정조준",
+   "desc": "뉴스토마토 = 이명신 기자 | 삼성전자(005930)가 로봇과 자동차 등 피지컬 인공지능(AI)용 반도체 시장 공략에... 데이터센터용 고성능 AI 반도체에 더해 로봇과 자동차에 탑재되는 연산·제어용 반도체로 파운드리(반도체...",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1324063&inflow=N",
+   "naver": "http://www.newstomato.com/ReadNews.aspx?no=1324063&inflow=N",
+   "pub": "2026-12-14T16:24:00+09:00"
   },
   "6-9": {
    "cat": "로봇&모빌리티",
-   "title": "LG디스플레이, 사람 닮은 ‘로봇 얼굴’ CES서 첫 공개",
-   "desc": "휴머노이드 로봇용 차세대 디스플레이를 선보인다. LG디스플레이는 13일 “CES 2027에서 차세대 디스플레이 솔루션으로 휴머노이드 로봇용 ‘리얼 페이스 디스플레이’를 공개한다”고 밝혔다. 리얼 페이스...",
-   "url": "https://www.kmib.co.kr/article/20261213500592",
-   "naver": "https://n.news.naver.com/mnews/article/005/0001890906?sid=101",
-   "pub": "2026-12-13T15:46:00+09:00"
+   "title": "12월 둘째 주 국내 ETF 시장, 반도체 인버스·휴머노이드 로봇 강세",
+   "desc": "반면 휴머노이드 로봇 산업에 대한 기대감과 석유화학 업종은 구조조정, 정부의 기업가치 제고 정책... 국내 주간 수익률 상위 3위부터 6위까지는 휴머노이드 로봇 관련 ETF가 차지했다. 한국투자신탁운용의 'ACE...",
+   "url": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187624",
+   "naver": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187624",
+   "pub": "2026-12-14T16:22:00+09:00"
   },
   "6-10": {
    "cat": "로봇&모빌리티",
-   "title": "빚내서 로봇주 샀다…코스닥 신용거래 TOP3 모두 로봇주",
-   "desc": "12월 코스닥 신용거래융자 잔고 증가 상위 3개 종목이 모두 로봇 관련주로 나타났다. 휴머노이드 양산 기대가 커지면서 액추에이터 등 핵심 부품 수요와 관련 공급망이 확대될 것이라는 기대감이 로봇주에 대한...",
-   "url": "https://www.fnnews.com/news/202612131141379865",
-   "naver": "https://n.news.naver.com/mnews/article/014/0005618329?sid=101",
-   "pub": "2026-12-13T15:07:00+09:00"
+   "title": "LG전자, 피지컬 AI 안전 인증 세계 최초 획득… 로봇 상용화 속도",
+   "desc": "ㅣLG전자 LG전자가 로봇에 적용하는 피지컬 인공지능(AI) 기술 안전성을 국제적으로 인정받으며 로봇 사업 상용화에 속도를 내고 있다. LG전자는 글로벌 인증기관 UL 솔루션즈로부터 산업용 로봇에 적용되는...",
+   "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364337",
+   "naver": "http://www.biztribune.co.kr/news/articleView.html?idxno=364337",
+   "pub": "2026-12-14T16:18:00+09:00"
   },
   "7-1": {
    "cat": "AI",
-   "title": "코뿔소에는 위치 추적 AI 목걸이, 코끼리 수색에는 드론 활용 …첨단 기...",
-   "desc": "AI 발찌가 이상 행동을 감지하면 드론이 출동해 무슨 일인지 살피는데요. 농가에 불쑥 찾아온 코끼리를... 조심하세요.\" 코뿔소의 발에 부착한 AI 발찌가 이상 신호를 보내 보호재단 직원들이 출동한 겁니다. 다른...",
-   "url": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236143",
-   "naver": "https://n.news.naver.com/mnews/article/057/0001982494?sid=104",
-   "pub": "2026-12-13T20:05:00+09:00"
+   "title": "갤럭시코퍼레이션, 도쿄 공연 전석 매진…글로벌 피지컬 AI 월드투어 확...",
+   "desc": "글로벌 피지컬 AI 엔터테크 기업 갤럭시코퍼레이션이 12월 14일 일본 도쿄 유나이티드 시네마 도요스에서 개최하는 ‘ROBOT ARENA : JAPAN’의 전석 매진을 기록했다고 밝혔다. 티켓은 일본 티켓 예매 플랫폼 ‘티켓피아...",
+   "url": "https://www.joongang.co.kr/article/25487393",
+   "naver": "https://n.news.naver.com/mnews/article/025/0003572397?sid=103",
+   "pub": "2026-12-14T16:55:00+09:00"
   },
   "7-2": {
    "cat": "AI",
-   "title": "경과원, 경기·대만 혁신기업 17개사 연결… AI·로봇 기술협력 확대",
-   "desc": "이어 비즈니스 매칭에서는 기업별 수요에 따라 ▲콘텐츠·투자연계 ▲보안·통신 ▲물류·로봇자동화 ▲스마트공간·안전 ▲헬스케어 AI 등 5개 분야별 라운드테이블을 운영했다. 대만의 AI 연산용 GPU 관리 소프트웨어...",
-   "url": "https://www.globalepic.co.kr/view.php?ud=2026121113530875925f69d33b22_29",
-   "naver": "https://www.globalepic.co.kr/view.php?ud=2026121113530875925f69d33b22_29",
-   "pub": "2026-12-13T19:52:00+09:00"
+   "title": "'방산의 두뇌' 국산화 날개…국방반도체법 시행에, K방산 AI 생태계 확장...",
+   "desc": "'방산의 두뇌'로 불리는 국방 반도체와 인공지능(AI)이 미래 전장의 핵심 승부처로 떠오르면서 국내... 피지컬 AI, 우주 데이터센터까지 전방위 생태계 구축에 나섰다. 14일 방산업계에 따르면 국방반도체법이 지난 10일...",
+   "url": "https://www.newsis.com/view/NISX20261214_0003908248",
+   "naver": "https://n.news.naver.com/mnews/article/003/0014382496?sid=101",
+   "pub": "2026-12-14T16:53:00+09:00"
   },
   "7-3": {
    "cat": "AI",
-   "title": "울산소방, AI 구조·수색 드론 배치",
-   "desc": "이에 대해 동구는 \"주민들의 의료 이용 여건을 개선하기 위해 AI·IoT 기반 건강관리사업과 방문의료 지원사업, 공공심야약국 지정 등 다양한 보건의료사업을 추진하고 있으며 내년 3월 개소를 목표로 남목...",
-   "url": "http://www.ujeil.com/news/articleView.html?idxno=396901",
-   "naver": "http://www.ujeil.com/news/articleView.html?idxno=396901",
-   "pub": "2026-12-13T19:32:00+09:00"
+   "title": "1기 '완판' 충북 AI로봇 과정, 2기 선착순 20명 모집",
+   "desc": "뉴데일리 표윤지 기자 = 1기 때 정원의 두 배가 넘는 지원자가 몰렸던 충북 유일의 인공지능(AI)로봇 인재 양성 과정이 2기 교육생을 찾는다. 이노비즈 기업혁신성장센터는 고용노동부 K-디지털트레이닝 AI캠퍼스 사업의...",
+   "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/14/2026121450291.html",
+   "naver": "https://cc.newdaily.co.kr/site/data/html/2026/12/14/2026121450291.html",
+   "pub": "2026-12-14T16:52:00+09:00"
   },
   "7-4": {
    "cat": "AI",
-   "title": "청주대 충북드론·UAM연구센터, AI 고속 무인기 ‘이목 집중’",
-   "desc": "뉴데일리 장해순 기자 = 청주대 충북드론·UAM연구센터가 개발한 대드론용 AI 무인기가 ‘2026 K-DEX(대한민국... 인공지능(AI) 기반 고속 무인기와 산학협력 연구 성과를 선보였다고 13일 밝혔다. 전시회에서 선보인...",
-   "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/13/2026121350101.html",
-   "naver": "https://cc.newdaily.co.kr/site/data/html/2026/12/13/2026121350101.html",
-   "pub": "2026-12-13T19:22:00+09:00"
+   "title": "김해 인제대·김해시, 청소년 AI·로봇 코딩대회 마무리…과정 중심 평...",
+   "desc": "인제대와 김해시는 12일 김해동부스포츠센터에서 '2026 김해시 AI·로봇 코딩대회'를 개최하고 있다. 인제대는 김해시와 지난 12일 김해동부스포츠센터에서 '2026 김해시 AI·로봇 코딩대회'를 개최해 지역 청소년들이...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781570",
+   "naver": "https://www.gukjenews.com/news/articleView.html?idxno=3781570",
+   "pub": "2026-12-14T16:52:00+09:00"
   },
   "7-5": {
    "cat": "AI",
-   "title": "NC·방산기업 ‘독자기술 국방 피지컬AI 구축’ 맞손",
-   "desc": "AI 기술 기업과 육·해·공 방위산업 대표 기업들이 미래 전장의 판도를 바꿀 ‘소버린(주권형) 국방 피지컬 AI’ 생태계 구축에 손을 맞잡았다. NC AI는 지난 9~11일 열린 ‘대한민국 국제지상군방위산업전시회(K-DEX...",
-   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.22016004228",
-   "naver": "https://n.news.naver.com/mnews/article/658/0000163820?sid=101",
-   "pub": "2026-12-13T18:49:00+09:00"
+   "title": "대용량 데이터 실시간 전송 … AI공장 시대 '와이파이7' 뜬다",
+   "desc": "로봇·AI 검사 장비 등 확산 고해상 영상 동시분석 늘어 순간적 끊김없는 처리 중요 자율 이동로봇엔 5G망 유리 설비따라 혼합통신망 구축을 인공지능(AI) 기술이 스마트팩토리에서 설비와 로봇을 직접 움직이는 단계로...",
+   "url": "https://www.mk.co.kr/article/12233778",
+   "naver": "https://n.news.naver.com/mnews/article/009/0005777636?sid=105",
+   "pub": "2026-12-14T16:49:00+09:00"
   },
   "7-6": {
    "cat": "AI",
-   "title": "하이원리조트 스키장, 리프트 추락 위험 줄인다 ··· 비전 AI 기반 리프...",
-   "desc": "13일 강원랜드에 따르면 국내 스키장 최초로 '비전 AI 기반 리프트 불안정 탑승 감지 및 대응 시스템'을 개발해 운영에 들어간다. 김도균 대표는 \"하이원리조트 레저 부문에 피지컬 AI 기반 안전 기술을 선도적으로 적용한다...",
-   "url": "https://gw.newdaily.co.kr/site/data/html/2026/12/13/2026121350099.html",
-   "naver": "https://gw.newdaily.co.kr/site/data/html/2026/12/13/2026121350099.html",
-   "pub": "2026-12-13T18:44:00+09:00"
+   "title": "드론축구부터 AI 코딩까지…군위인재양성원 '에듀페스타'에 230여 명",
+   "desc": "학생들이 한 해 동안 쌓은 배움의 결실을 나누고 드론·인공지능(AI) 등 미래 교육을 체험하는 축제의 장이... 행사장에는 몰입수학·영어·독서 등 기초학습 프로그램을 비롯해 드론축구, 사고력 교육, AI 바이브 코딩...",
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094235",
+   "naver": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094235",
+   "pub": "2026-12-14T16:48:00+09:00"
   },
   "7-7": {
    "cat": "AI",
-   "title": "조지훈, 기업과 함께 ‘AI 특별도시 전주’시동",
-   "desc": "조지훈 전주시장이 대한민국 ‘AI 특별도시 전주’를 위해 피지컬AI 유망기업과 앵커기업 유치를 위한 적극 행보에 나섰다. 조 시장은 지난 11일 캠틱종합기술원(원장 노상흡) 주최로 전주첨단벤처단지에서 열린...",
-   "url": "https://sjbnews.com/news/news.php?number=895236",
-   "naver": "https://sjbnews.com/news/news.php?number=895236",
-   "pub": "2026-12-13T18:34:00+09:00"
+   "title": "하정우 \"울산, 피지컬 AI 실증에 최적\"…현대차 공장도 방문",
+   "desc": "인공지능(AI) 추진 상황 등을 점검했다. 이번 현장 방문은 정부가 지난 8월 '3대 메가프로젝트'와 연계해 동남권을 '초격차 제조AI 산업 거점벨트'로 육성하기로 한 데 따라 이뤄졌다. 울산과학기술원(UNIST)을 찾은 하...",
+   "url": "https://www.yna.co.kr/view/AKR20261214141500017?input=1195m",
+   "naver": "https://n.news.naver.com/mnews/article/001/0016498366?sid=105",
+   "pub": "2026-12-14T16:48:00+09:00"
   },
   "7-8": {
    "cat": "AI",
-   "title": "AI 프리미엄 가전 확대·로봇 육성… 삼성, DX 성장동력 다변화",
-   "desc": "이에 내년에는 인공지능(AI) 기반 프리미엄 제품 판매 확대와 공조·메드텍·로봇 등 신성장동력 육성을 통해 DX부문의 실적 반등을 꾀할 전망이다. 특히 그간 반도체 사업에 집중됐던 인공지능(AI) 시장 성장의 수혜를...",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005180",
-   "naver": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005180",
-   "pub": "2026-12-13T18:24:00+09:00"
+   "title": "\"DB 확대하고 보고서도 자동으로\"…농식품 수출 AI 서비스 '채티' 고도화",
+   "desc": "인공지능(AI) 서비스 '채티(ChaTi)'를 고도화해 새롭게 선보인다고 14일 밝혔다. 채티는 일상 언어로 질문하면 해외시장 동향, 국가별 수출입 규정, 품목별 통계 등 농식품 수출 정보를 찾아 답변하는 대화형 AI 서비스다....",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140149&t=NN",
+   "naver": "https://n.news.naver.com/mnews/article/215/0001276144?sid=101",
+   "pub": "2026-12-14T16:45:00+09:00"
   },
   "7-9": {
    "cat": "AI",
-   "title": "AI 기반 도시 기능 고도화·생활 인프라 촘촘히 채웠다 [기획① - 2026 도...",
-   "desc": "올해 군은 인공지능(AI)을 기반으로 도시 기능을 고도화하고 교통·환경·안전 등 생활 인프라를 확충하며... 피지컬 AI 기반 공공서비스 실증도 추진하고 있다. 교통 분야에서는 이동 비용은 낮추고 생활권은 넓혔다....",
-   "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/13/2026121350085.html",
-   "naver": "https://cc.newdaily.co.kr/site/data/html/2026/12/13/2026121350085.html",
-   "pub": "2026-12-13T18:24:00+09:00"
+   "title": "이노비즈 기업혁신성장센터, 충북 유일 'AI로봇제어 전문가 과정' 2기 모...",
+   "desc": "［충북일보］ 이노비즈 기업혁신성장센터는 고용노동부 K-디지털트레이닝 AI캠퍼스 사업의 일환으로 'AI로봇제어 전문가 과정' 2기 교육생 20명을 모집한다고 밝혔다. 이번 과정은 충북 지역에서 유일하게 운영되는...",
+   "url": "https://www.inews365.com/news/article.html?no=947959",
+   "naver": "https://www.inews365.com/news/article.html?no=947959",
+   "pub": "2026-12-14T16:44:00+09:00"
   },
   "7-10": {
    "cat": "AI",
-   "title": "'AI 특별도시 전주' 실현 기업 유치 박차",
-   "desc": "전주시가 대한민국 'AI 특별도시 전주' 실현을 위해 피지컬AI 유망기업 및 앵커기업 유치를 위한 현장 행보에 나섰다. 조지훈 시장은 지난 11일 캠틱종합기술원(원장 노상흡) 주최로 전주첨단벤처단지에서 열린 '피지컬AI...",
-   "url": "http://www.jjn.co.kr/news/articleView.html?idxno=1059958",
-   "naver": "http://www.jjn.co.kr/news/articleView.html?idxno=1059958",
-   "pub": "2026-12-13T18:04:00+09:00"
+   "title": "랜서세미컨덕터, \"액추에이터 특화 반도체로 피지컬 AI 시대 앞당길 것...",
+   "desc": "\"인공지능(AI)이 디지털 영역을 넘어 현실 세계로 확장하고 있습니다. 급변하는 환경에 맞춰 반도체 역시 기존과 다른 역할을 요구받고 있는 시점이죠.\" 김선호 랜서세미컨덕터 대표는 AI 패러다임 변화에 따른 반도체...",
+   "url": "https://www.mt.co.kr/industry/2026/12/14/2026121115244372578",
+   "naver": "https://n.news.naver.com/mnews/article/008/0005455098?sid=101",
+   "pub": "2026-12-14T16:41:00+09:00"
   }
  }
 }
