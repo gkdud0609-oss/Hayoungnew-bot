@@ -1,517 +1,373 @@
 {
- "saved": "2026-12-31T17:02:04.255076+09:00",
+ "saved": "2027-01-01T17:01:28.439064+09:00",
  "items": {
   "1-1": {
    "cat": "자사뉴스",
-   "title": "[긴급 진단] 농기계 1위 대동, 어쩌다 위기에",
-   "desc": "국내 농기계 1위 업체 ㈜대동이 2026년 상반기 매출 신기록을 세우고도 12월 18일 서울회생법원에 회생절차... 대동은 신청 당시 연체한 차입금은 없었지만 채권자들이 잇따라 상환을 요구하면 농기계 생산과 부품...",
-   "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84506",
-   "naver": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84506",
-   "pub": "2026-12-31T13:50:00+09:00"
+   "title": "'농슬라' 대동 560억대 유상증자 3주 만에 접고 회생 신청, 450억 채무상...",
+   "desc": "농기계 제조업체 대동이 유상증자로 주주들에게 560억 원 이상을 걷어 빚을 갚겠다던 계획을 3주 만에 접고 법원에 회생을 신청했다. 한때 '농슬라(농업+테슬라)'로 불리기도 하던 유망 기업의 침몰이다. 대동은...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455508",
+   "naver": "https://www.businesspost.co.kr/BP?command=article_view&num=455508",
+   "pub": "2027-01-01T06:00:00+09:00"
   },
   "1-2": {
    "cat": "자사뉴스",
-   "title": "대동發 유동성 위기 ‘일파만파’… 대리점 회생신청·2천억 국책사업도...",
-   "desc": "강원 철원 판매 대리점 간이회생 신청 대동모빌리티 어음 부도 누적 85건·45억원 농업AX플랫폼 사업 지연…정부·지자체 긴급 대응 [헤럴드경제=홍석희 기자] 국내 1위 농기계 제조업체 대동의 유동성 위기가 계열사와...",
-   "url": "https://biz.heraldcorp.com/article/10985378?ref=naver",
-   "naver": "https://n.news.naver.com/mnews/article/016/0002743966?sid=101",
-   "pub": "2026-12-31T13:48:00+09:00"
+   "title": "대구시, 대동 협력업체 유동성 지원",
+   "desc": "대구시가 기업 회생절차를 신청한 대동과 대동모빌리티 협력업체의 유동성 지원에 나섭니다. 대구시 조사에 따르면 대동, 대동모빌리티와 거래하는 지역 협력업체 중 67개사가 10월부터 납품대금 323억 원을 받지...",
+   "url": "https://news.skbroadband.com/news/articleView.html?idxno=247495",
+   "naver": "https://news.skbroadband.com/news/articleView.html?idxno=247495",
+   "pub": "2026-12-31T17:40:00+09:00"
   },
   "1-3": {
    "cat": "자사뉴스",
-   "title": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
-   "desc": "대동이 법정관리를 신청한 지 열흘이 지나면서 지역 협력업체들의 도미노식 도산 위험이 커지고 있습니다.... <기자> 엔진 부품을 만들어 100% 대동과 대동모빌리티에 납품하는 협력업체 대표는 사태가 길어지면 파산밖에...",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102&plink=ORI&cooper=NAVER",
-   "naver": "https://n.news.naver.com/mnews/article/055/0001414443?sid=102",
-   "pub": "2026-12-31T12:34:00+09:00"
-  },
-  "1-4": {
-   "cat": "자사뉴스",
-   "title": "진보당 “대동 협력업체 노동자 2천여 명…대책 촉구”",
-   "desc": "진보당 경남도당이 어제(30일) 기자회견을 열고, 국내 최대 농기계 기업인 대동의 회생절차로 연쇄 도산 위기에 놓인 협력업체를 위해 정부와 경상남도의 대책 마련을 촉구했습니다. 진보당은 2차·3차 협력업체까지...",
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752894&ref=A",
-   "naver": "https://n.news.naver.com/mnews/article/056/0012323845?sid=100",
-   "pub": "2026-12-31T10:33:00+09:00"
-  },
-  "1-5": {
-   "cat": "자사뉴스",
-   "title": "대동 회생절차에 농기계 수리 차질 우려…정부, 봄 영농철 대응체계 마...",
-   "desc": "대동의 회생절차 개시 신청으로 농기계 부품 공급과 수리 서비스에 차질이 우려되자 정부가 봄 영농철을... 농림축산식품부는 대동의 경영위기가 농업과 농기계 산업에 미치는 영향을 점검하고 농업인의 영농활동 차질을...",
-   "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73272",
-   "naver": "https://www.youngnong.co.kr/news/articleView.html?idxno=73272",
-   "pub": "2026-12-31T10:08:00+09:00"
-  },
-  "1-6": {
-   "cat": "자사뉴스",
-   "title": "[대동 부도] ③ 1조원 빚더미, 회생절차 시작...M&A도 불투명",
-   "desc": "김준식 대동 회장. 대동 제공. | 서울=한스경제 박정현 기자 | 대동그룹의 경영 정상화는 신규 투자자 유치와 채무조정을 얼마나 빠르게 성사시키느냐에 달렸다. 모회사 대동에 이어 주요 종속회사인 대동모빌리티까지...",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899166",
-   "naver": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899166",
-   "pub": "2026-12-31T06:10:00+09:00"
-  },
-  "1-7": {
-   "cat": "자사뉴스",
-   "title": "[사설] 대동 회생 신청, 충격 최소화할 실효적 대책 시급하다",
-   "desc": "대구에 본사를 둔 국내 농기계 1위 기업 <주>대동이 최근 서울회생법원에 회생절차 개시와 자율구조조정지원(ARS) 프로그램을 신청했다. 향토 대표 제조기업이자 대한민국 농기계 산업의 중추인 대동이 법정관리 문턱에...",
-   "url": "https://www.yeongnam.com/web/view.php?key=20261230021289792",
-   "naver": "https://www.yeongnam.com/web/view.php?key=20261230021289792",
-   "pub": "2026-12-31T06:02:00+09:00"
-  },
-  "1-8": {
-   "cat": "자사뉴스",
-   "title": "대동 회생신청에 2546억 '농업AX플랫폼' 지연…연내 SPC 설립 불발",
-   "desc": "국내 농기계 1위 업체인 대동의 경영위기로 2546억원 규모의 국가 농업AX(인공지능 전환)플랫폼 구축 사업이... 31일 관계부처에 따르면 농림축산식품부는 지난 7월27일 대동을 대표법인으로 하는 전남광주통합특별시...",
-   "url": "https://www.newsis.com/view/NISX20261230_0003929457",
-   "naver": "https://n.news.naver.com/mnews/article/003/0014416287?sid=101",
-   "pub": "2026-12-31T06:00:00+09:00"
-  },
-  "1-9": {
-   "cat": "자사뉴스",
-   "title": "[분석] 대동은 숨기지 않았다, 우리가 읽지 않았다",
-   "desc": "국내 1위 농기계 업체 대동이 12월 18일 회생절차 개시를 신청했다. 많은 이들이 갑작스럽다고 했다.... 대동은 왜 위기에 빠졌는가가 아니라, 우리는 왜 그것을 감지하지 못했는가. ■ 매출만 보고 재고는 보지...",
-   "url": "https://www.farminsight.net/news/articleView.html?idxno=17465",
-   "naver": "https://www.farminsight.net/news/articleView.html?idxno=17465",
-   "pub": "2026-12-31T02:22:00+09:00"
-  },
-  "1-10": {
-   "cat": "자사뉴스",
-   "title": "대구시, 대동 협력사 유동성 긴급 지원",
-   "desc": "대동 협력업체 지원 논의. 대구시 제공.대구시가 지난 18일 ㈜대동에 이어 24일 ㈜대동모빌리티까지 회생절차 개시를 신청함에 따라 납품대금을 받지 못한 협력업체의 실질적인 지원에 나선다. 대구시는 30일 산격청사...",
-   "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570043",
-   "naver": "https://www.idaegu.co.kr/news/articleView.html?idxno=570043",
-   "pub": "2026-12-30T21:54:00+09:00"
+   "title": "대동 회생신청에 협력업체 줄도산 위기…대구시, 500억 긴급 지원",
+   "desc": "국내 농기계 1위 기업 대동과 계열사 대동모빌리티의 회생절차 신청 여파로 협력업체들이 줄도산 위기에 내몰리자 대구시가 긴급 지원에 나섰다. 31일 대구시에 따르면 전날 시는 대동·대동모빌리티 협력업체 및...",
+   "url": "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500212?wlog_tag3=naver",
+   "naver": "https://n.news.naver.com/mnews/article/081/0003713931?sid=101",
+   "pub": "2026-12-31T17:37:00+09:00"
   },
   "2-1": {
    "cat": "경쟁사",
-   "title": "'통합 1년' HD건설기계, 2년차 발전엔진 '승부수' 던졌다",
-   "desc": "HD건설기계가 다음 달 1일 통합 2년 차를 맞아 성장동력을 엔진으로 넓힌다. 통합 첫해에는 건설기계가 실적을 이끌었다. 올해 3분기 누적 영업이익이 연초 제시한 연간 목표를 넘어섰다. 2027년부터는 북미에서...",
-   "url": "https://www.fntimes.com/html/view.php?ud=202612311111459173fa6b69a559_18",
-   "naver": "https://www.fntimes.com/html/view.php?ud=202612311111459173fa6b69a559_18",
-   "pub": "2026-12-31T11:30:00+09:00"
-  },
-  "2-2": {
-   "cat": "경쟁사",
-   "title": "4분기에만 1조원 수주… HD건설기계, 美 데이터센터용 발전 엔진 공략",
-   "desc": "HD현대 산하 HD건설기계가 4분기에만 1조원에 육박하는 발전용 엔진 공급 계약을 잇달아 수주하며 엔진 사업 확대에 속도를 내고 있다. 미국 인공지능(AI) 데이터센터의 전력 수요 증가에 대응해 발전용 엔진 사업을...",
-   "url": "https://biz.chosun.com/industry/company/2026/12/31/UERQRQ5AKNEFBCKLSK46U6NTIE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "naver": "https://n.news.naver.com/mnews/article/366/0001215064?sid=101",
-   "pub": "2026-12-31T10:01:00+09:00"
-  },
-  "2-3": {
-   "cat": "경쟁사",
-   "title": "문재영號 HD건설기계, 통합 첫해부터 빛난 엔진사업",
-   "desc": "문재영 HD건설기계 사장이 통합법인 출범 첫해부터 사업 다각화 전략을 성과로 연결하고 있다. 주력인 건설기계 사업의 수익성을 끌어올리는 동시에 엔진사업에서는 북미 시장을 중심으로 1조원에 육박하는 일감을...",
-   "url": "https://www.newsway.co.kr/news/view?ud=2026123009372625729",
-   "naver": "https://www.newsway.co.kr/news/view?ud=2026123009372625729",
-   "pub": "2026-12-31T09:54:00+09:00"
-  },
-  "2-4": {
-   "cat": "경쟁사",
-   "title": "LS엠트론어린이집, 직접만든 쿠키 수익금 전액 기부",
-   "desc": "LS엠트론어린이집(원장 이소영) 원아들이 직접 만든 쿠키를 판매해 마련한 수익금 84만5천원을 어려운 이웃을 위해 기부했다. LS엠트론어린이집(원장 이소영) 원아들이 직접 만든 쿠키를 판매해 마련한 수익금 84만5천원을...",
-   "url": "https://www.domin.co.kr/news/articleView.html?idxno=1580417",
-   "naver": "https://www.domin.co.kr/news/articleView.html?idxno=1580417",
-   "pub": "2026-12-30T18:24:00+09:00"
+   "title": "건설·재건주, 현대건설 2%대 내려…HD건설기계·태영건설 소폭 상승",
+   "desc": "현대건설(000720)이 2%대 하락으로 낙폭이 컸고, HD건설기계(267270)는 소폭 올랐다. GS건설(006360)은 31,800원으로 250원(0.78%) 약세를 보였고, 애프터마켓 거래에서 31,800원으로 같은 가격에 머물렀다....",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640540",
+   "naver": "https://www.cbci.co.kr/news/articleView.html?idxno=640540",
+   "pub": "2027-01-01T12:06:00+09:00"
   },
   "3-1": {
    "cat": "시장 동향",
-   "title": "제주테크노파크, 사용후 배터리 활용 농기계 100대 무상 보급",
-   "desc": "(사진=제주테크노파크) 제주테크노파크(제주TP)는 전기차 사용후 배터리를 활용한 이동형 농기계 100대를... 이동형 농기계를 중심으로 구성됐다. 해당 제품들은 과수원과 비닐하우스 등 작업 현장에 즉시 투입이 가능해...",
-   "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604738",
-   "naver": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604738",
-   "pub": "2026-12-31T16:04:00+09:00"
+   "title": "거제시, 내년 농기계 구입비 최대 2000만원 지원",
+   "desc": "거제시가 내년 농기계를 구입하는 농업인에게 최대 2000만원을 지원한다. 거제시농업기술센터는 농촌 고령화에 따른 일손 부족과 농가의 장비 구입 부담을 덜기 위해 내년 1월 4일부터 29일까지 농기계 공급확대 사업...",
+   "url": "https://www.metroseoul.co.kr/article/20261231500311",
+   "naver": "https://www.metroseoul.co.kr/article/20261231500311",
+   "pub": "2027-01-01T12:02:00+09:00"
   },
   "3-2": {
    "cat": "시장 동향",
-   "title": "의성군, 농기계 지원 67억 '역대급' 투입… 전년보다 59% 껑충",
-   "desc": "총 5억 6,000만 원을 들여 전동형 농기계와 탈부착식 배터리 등을 보급함으로써, 탄소 배출을 줄이는 동시에... '일손은 줄고 인건비는 뛰는' 농촌 현장에서 67억 원이라는 과감한 농기계 투자는 가뭄의 단비 같은 소식이다....",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510599",
-   "naver": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510599",
-   "pub": "2026-12-31T14:10:00+09:00"
-  },
-  "3-3": {
-   "cat": "시장 동향",
-   "title": "괴산군, 농기계 임대료 내년 1월 8일부터 정상화",
-   "desc": "군은 요금 변경에 따른 현장 혼선을 줄이기 위해 농기계임대사업소에 안내문을 붙이고 읍·면 이장회의와... 감면은 유지하고 앞으로도 농기계임대사업소 확충 등 다양한 영농 지원책을 차질 없이 추진하겠다\"고 밝혔다.",
-   "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=366404",
-   "naver": "https://www.ccreview.co.kr/news/articleView.html?idxno=366404",
-   "pub": "2026-12-31T13:48:00+09:00"
-  },
-  "3-4": {
-   "cat": "시장 동향",
-   "title": "농가 경영 부담 던다…의성군 내년 농기계 지원에 67억원",
-   "desc": "경북 의성군이 내년 농업기계 지원에 올해보다 약 25억원(59%) 늘어난 67억원을 투입한다고 30일 밝혔다. 농촌 고령화와 일손 부족, 인건비 상승 등으로 어려움을 겪는 농가의 경영 부담을 줄이고 농업 현장의 기계화를...",
-   "url": "https://www.imaeil.com/page/view/2026123110541554698",
-   "naver": "https://n.news.naver.com/mnews/article/088/0001048835?sid=102",
-   "pub": "2026-12-31T13:01:00+09:00"
-  },
-  "3-5": {
-   "cat": "시장 동향",
-   "title": "서천군, '임대 농기계 운반서비스' 연중 확대 운영",
-   "desc": "충남 서천군이 농기계를 빌리고도 운반할 차량이 없어 어려움을 겪는 농업인들을 위해 내년 1월부터 '임대 농기계 운반서비스'를 연중 확대 운영한다.(사진제공=서천군) 충남 서천군이 농기계를 빌리고도 운반할 차량이...",
-   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929930",
-   "naver": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929930",
-   "pub": "2026-12-31T10:44:00+09:00"
-  },
-  "3-6": {
-   "cat": "시장 동향",
-   "title": "오이 스마트농업·농기계 온라인 과정 59개 개발",
-   "desc": "스마트농업과 농기계·농기구 현장 실무를 다루는 온라인 교육과정 59개를 신규 개발했다고 밝혔다. 오이 품목 과정 49개와 농기계·농기구 과정 10개다. 영농 숙련도에 맞춰 배운다 농정원은 매년 청년농업인을 대상으로...",
-   "url": "https://www.nongup.net/news/articleView.html?idxno=34290",
-   "naver": "https://www.nongup.net/news/articleView.html?idxno=34290",
-   "pub": "2026-12-31T10:42:00+09:00"
-  },
-  "3-7": {
-   "cat": "시장 동향",
-   "title": "자율주행 트랙터 임대 확대…AI 병해충 진단 372종으로[새해 달라지는 ...",
-   "desc": "내년부터 자율주행 트랙터 등 첨단 농기계의 공동 이용이 확대되고 수확·방제 등 농작업에 인공지능(AI)... 우선 농업인이 농기계임대사업소에서 자율주행 트랙터 등 첨단 농기계를 빌려 쓸 수 있도록 공동 이용 여건을...",
-   "url": "https://www.newsis.com/view/NISX20261230_0003929543",
-   "naver": "https://n.news.naver.com/mnews/article/003/0014416706?sid=101",
-   "pub": "2026-12-31T10:00:00+09:00"
-  },
-  "3-8": {
-   "cat": "시장 동향",
-   "title": "경북 시·군의회 의장들, 영덕서 월례회...농기계 임대료 감면 연장 등 ...",
-   "desc": "영덕군에서 열린 제351차 월례회에 참석한 경북 시·군의회 의장들 모습. 사진=영덕군의회 제공 경상북도 시군의회의장협의회가 지방의회 정책지원관 배치 확대와 농업기계 임대료 감면 연장, 울릉 항로 여객선 공영제...",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440449",
-   "naver": "https://daily.hankooki.com/news/articleView.html?idxno=1440449",
-   "pub": "2026-12-31T09:46:00+09:00"
-  },
-  "3-9": {
-   "cat": "시장 동향",
-   "title": "전북도, '스마트 건설기계 무인시공' 규제자유특구 후보과제 선정",
-   "desc": "전북특별자치도는 중소벤처기업부가 주관하는 2027년 규제자유특구 후보과제 선정 공모에서 전북 스마트 건설기계 무인시공 과제가 최종 후보과제로 선정됐다고 31일 밝혔다. 이번 공모는 실증특례를 통해 신기술·신산업...",
-   "url": "https://www.etnews.com/20261230000357",
-   "naver": "https://n.news.naver.com/mnews/article/030/0003502568?sid=102",
-   "pub": "2026-12-31T09:31:00+09:00"
-  },
-  "3-10": {
-   "cat": "시장 동향",
-   "title": "경북 시·군의회, \"의원 1명당 정책지원관 1명\" 한목소리…농기계 감면...",
-   "desc": "경상북도시군의회의장협의회 제351차 월례회 참석자들이 기념 촬영하고 있다. 사진제공 ㅣ 영덕군의회  경상북도시군의회의장협의회가 28일 영덕군에서 제351차 월례회를 열고 지방자치 발전과 지역 현안 해법을...",
-   "url": "https://www.greened.kr/news/articleView.html?idxno=359120",
-   "naver": "https://www.greened.kr/news/articleView.html?idxno=359120",
-   "pub": "2026-12-31T05:39:00+09:00"
+   "title": "[신년사] 오양균 한국종합건설기계설비협회 회장",
+   "desc": "AI와 디지털 기술은 기계설비를 설계하고 시공하는 방식부터 건물 안에서 설비를 운전하고 관리하는... 탄소중립은 기계설비산업이 앞장 서야 할 또 하나의 과제입니다. 건물 의 냉난방에 드는 에너지를 줄이려 면 고효율...",
+   "url": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53538",
+   "naver": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53538",
+   "pub": "2027-01-01T11:06:00+09:00"
   },
   "4-1": {
    "cat": "스마트농업&기후위기",
-   "title": "기후위기 교육도 달라진다…인천 환경교육센터, 탄소중립 전문기관에 맡...",
-   "desc": "기후위기가 일상적인 환경 문제로 자리 잡으면서 시민들의 환경교육을 탄소중립 실천으로 연결하는 일이 중요해지고 있다. 인천시가 지역 환경교육의 중심 역할을 해온 환경교육센터의 운영기관을 교체하고 탄소중립...",
-   "url": "https://www.fnnews.com/news/202612311600247059",
-   "naver": "https://n.news.naver.com/mnews/article/014/0005627330?sid=102",
-   "pub": "2026-12-31T16:04:00+09:00"
+   "title": "메타파머스, 상주 스마트팜서 농작업 피지컬 AI 데이터 수집 본격화",
+   "desc": "피지컬 AI(인공지능) 전문기업 메타파머스가 경북 상주 스마트팜 혁신밸리에서 농작업 데이터 수집을 본격화했다고 1일 밝혔다. 상주 온실 작업자들이 오이 줄기 사이에서 열매를 딸 때 쥐는 도구는 카메라와 센서가 달린...",
+   "url": "https://www.mt.co.kr/future/2027/01/01/2027010105410086411",
+   "naver": "https://n.news.naver.com/mnews/article/008/0005462778?sid=101",
+   "pub": "2027-01-01T10:03:00+09:00"
   },
   "4-2": {
    "cat": "스마트농업&기후위기",
-   "title": "김포고촌농협, 스마트농업 교육…디지털 영농 역량 높여",
-   "desc": "경기 김포고촌농협(조합장 조동환)이 12월29일 장곡지점에서 선도·청년농민 등 30여명을 대상으로 스마트농업 교육을 했다(사진). 이번 교육은 기후변화와 농촌 고령화, 생산비 증가 등 농업환경 변화에 대응해 농민들의...",
-   "url": "https://www.nongmin.com/article/20261231500114",
-   "naver": "https://n.news.naver.com/mnews/article/662/0000111743?sid=102",
-   "pub": "2026-12-31T15:40:00+09:00"
+   "title": "[신년사] 최재형 보은군수 \"정주여건 개선·스마트농업 대전환\"",
+   "desc": "뉴데일리 표윤지 기자 = 최재형 충북 보은군수가 정주여건 개선과 산업 기반 확충, 스마트농업으로의 대전환 등을 새해 군정의 주요 과제로 제시했다. 최 군수는 1일 신년사를 통해 \"인구 감소와 지역경제 활성화...",
+   "url": "https://cc.newdaily.co.kr/site/data/html/2027/01/01/2027010150004.html",
+   "naver": "https://cc.newdaily.co.kr/site/data/html/2027/01/01/2027010150004.html",
+   "pub": "2027-01-01T09:06:00+09:00"
   },
   "4-3": {
    "cat": "스마트농업&기후위기",
-   "title": "강호동 농협중앙회장, 보급형 스마트팜 전국으로 확산…'돈 버는 농업'...",
-   "desc": "농협중앙회가 2027년 보급형 스마트팜의 전국 확산과 농작업 기계화 지원을 통해 '돈 버는 농업'으로의 전환에... 핵심 사업은 국내 농업 현실에 맞춘 보급형 스마트팜이다. 스마트팜은 정보통신기술(ICT)을 활용해 온도와...",
-   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143598",
-   "naver": "https://www.e-science.co.kr/news/articleView.html?idxno=143598",
-   "pub": "2026-12-31T15:40:00+09:00"
+   "title": "[2027 신년사]공영민 고흥군수 \"우주·드론·스마트팜으로 고흥 도약\"",
+   "desc": "공영민 전남광주통합특별시 고흥군수가 2027년 우주·드론·스마트팜을 3대 미래 전략산업으로 육성하고... 스마트팜 분야에서는 기존 10만평 규모의 스마트팜 혁신밸리 주변으로 70여만평 규모의 고흥형 농수축산...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=762913",
+   "naver": "https://www.econovill.com/news/articleView.html?idxno=762913",
+   "pub": "2027-01-01T08:36:00+09:00"
   },
   "4-4": {
    "cat": "스마트농업&기후위기",
-   "title": "버려진 석탄재·접는 스마트팜이 돈이 된다… 건국대 실험실서 나온 10가...",
-   "desc": "특히 버려지는 석탄재를 에너지·환경 소재로 바꾸는 기술(리뉴매터리얼스)과 접었다 펴는 모듈형 스마트팜(유레카 공작소·유레카랩), 인공지능(AI)으로 부동산 분쟁을 푸는 서비스(프롭솔브) 등 당장 시장에 내놓을 수...",
-   "url": "https://www.fnnews.com/news/202612311429478562",
-   "naver": "https://n.news.naver.com/mnews/article/014/0005627252?sid=102",
-   "pub": "2026-12-31T14:31:00+09:00"
+   "title": "[남극의 스마트팜] 영하 38℃ 극한에서 신선 농산물 자급…“흙 한줌없...",
+   "desc": "장보고과학기지 스마트팜 얘기다. 기지에 머무는 대원들은 삼겹살을 굽는 날이면 이곳에서 쌈채소를 딴다.... 기지가 준공된 2014년부터 스마트팜은 대원들의 식탁에 신선한 채소와 과일을 공급해왔다. 국내 스마트팜...",
+   "url": "https://www.nongmin.com/article/20261229500508",
+   "naver": "https://n.news.naver.com/mnews/article/662/0000111784?sid=104",
+   "pub": "2027-01-01T05:01:00+09:00"
   },
   "4-5": {
    "cat": "스마트농업&기후위기",
-   "title": "대전중수청, 스마트팜 기술 빼낸 혐의 중견기업 압수수색",
-   "desc": "대전 지방 중대범죄수사청이, 스마트팜 기술을 무단으로 빼낸 혐의를 받는 대전의 한 중견기업에 대해, 강제수사에 나섰습니다. 대전중수청은 온도와 습도 등 농작물 생육 환경을 자동 조절하는 스마트팜 제어 기술을...",
-   "url": "https://tjmbc.co.kr/NewsArticle/881963",
-   "naver": "https://tjmbc.co.kr/NewsArticle/881963",
-   "pub": "2026-12-31T08:00:00+09:00"
+   "title": "[신년기획-①]일상화된 기후위기…농업·농촌 생존 전략",
+   "desc": "수치로 본 위기, 계속되는 피해·높아진 손해율 기후위기가 일상이 된 현실은 농업보험의 실적 지표에서도 고스란히 드러난다. 업계에 따르면 농작물재해보험의 가입금액은 2001년 924억 원에서 2024년 31조 5751억...",
+   "url": "http://www.amnews.co.kr/news/articleView.html?idxno=76461",
+   "naver": "http://www.amnews.co.kr/news/articleView.html?idxno=76461",
+   "pub": "2027-01-01T00:06:00+09:00"
   },
   "4-6": {
    "cat": "스마트농업&기후위기",
-   "title": "[신년인터뷰] 공영민 고흥군수 \"우주·드론·스마트팜 집중 육성\"",
-   "desc": "30일 \"우주·드론·스마트팜 등 3대 미래 전략산업을 본격화해 성장 동력을 키워나가겠다\"고 밝혔다. 공... 기존에 조성된 스마트팜 혁신밸리 33만㎡(10만평) 주변으로 231만㎡(70만평)의 대규모 고흥형 농수축산 스마트팜...",
-   "url": "https://www.yna.co.kr/view/AKR20261228119900054?input=1195m",
-   "naver": "https://n.news.naver.com/mnews/article/001/0016529108?sid=102",
-   "pub": "2026-12-31T08:00:00+09:00"
+   "title": "데스크) 기획, 다시묻다] 기후위기 직격탄",
+   "desc": "이제는 일상이 돼버린 이상 기후, 농수산물이 밀집한 우리 지역은 어떤 대비가 필요할까요. 김하은... [타가CG] 갑작스러운 이상 기후에 속이 타들어가는 건 농민만이 아닙니다. 고흥의 한 김 양식장에서 양식망 철거...",
+   "url": "https://ysmbc.co.kr/NewsArticle/1552884",
+   "naver": "https://ysmbc.co.kr/NewsArticle/1552884",
+   "pub": "2026-12-31T21:00:00+09:00"
   },
   "4-7": {
    "cat": "스마트농업&기후위기",
-   "title": "청년농 온라인 교육 59개 신설…오이 스마트농업부터 농기계 정비까지",
-   "desc": "청년농업인이 오이 스마트농업 기술부터 농기계·농기구 사용과 자가정비까지 온라인으로 배울 수 있는 교육과정 59개가 새롭게 마련됐다. 재배 품목별 전문기술과 현장 실무를 함께 익힐 수 있도록 교육 범위를 확대한...",
-   "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73252",
-   "naver": "https://www.youngnong.co.kr/news/articleView.html?idxno=73252",
-   "pub": "2026-12-30T22:08:00+09:00"
+   "title": "스마트팜 실패에도 기회 받은 주봉진…전고체 전지에 사활건다",
+   "desc": "쌓았지만 스마트팜서는 부진…이수스페셜티케미컬 황화리튬 신사업 재도전 주봉진 전 이수화학 그린바이오부문 대표이사 부사장이 그룹의 새 미래 먹거리 확보에 재도전한다. 앞서 신사업으로 키워왔던 스마트팜...",
+   "url": "https://dealsite.co.kr/articles/175597",
+   "naver": "https://dealsite.co.kr/articles/175597",
+   "pub": "2026-12-31T17:02:00+09:00"
   },
   "4-8": {
    "cat": "스마트농업&기후위기",
-   "title": "진병영 함양군수, 영동군 임대형 스마트팜 현장 방문",
-   "desc": "▲ 진병영 함양군수와 농업기술센터 소장 등 관계자들이 29일 충북 영동군 임대형 스마트팜 현장을 방문해 스마트농업육성지구 조성사업의 타당성과 운영 효과 등을 살펴봤다. /함양군 스마트농업육성지구 조성 공모...",
-   "url": "http://www.gndomin.com/news/articleView.html?idxno=503080",
-   "naver": "http://www.gndomin.com/news/articleView.html?idxno=503080",
-   "pub": "2026-12-30T18:22:00+09:00"
+   "title": "[신년사] 이병래 손보협회장 \"승풍파랑…AI·기후위기 속 기회 찾아야\"",
+   "desc": "특히 인공지능(AI)의 확산과 인구구조 변화, 기후위기 등이 새로운 위험을 불러오는 동시에 손해보험산업의 보장영역을 넓힐 기회가 될 것으로 내다봤다. 금융의 공공성과 사회적 책임, 소비자 보호에 대한 시대적 요구가...",
+   "url": "https://www.apnews.kr/news/articleView.html?idxno=3054819",
+   "naver": "https://www.apnews.kr/news/articleView.html?idxno=3054819",
+   "pub": "2027-01-01T13:22:00+09:00"
   },
   "4-9": {
    "cat": "스마트농업&기후위기",
-   "title": "기후위기가 바꾼 세계 경제질서…韓, 녹색대전환으로 탈탄소 전환 시험...",
-   "desc": "◇ 기후위기가 바꾸는 글로벌 경제질서…탄소가 산업 경쟁력 좌우 지난 16일 세계적인 재보험사 스위스리 산하 스위스리연구소(Swiss Re Institute)가 발표한 2026년 자연재해 손실 잠정 추계에 따르면 올해 전 세계...",
-   "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89933",
-   "naver": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89933",
-   "pub": "2026-12-31T16:20:00+09:00"
+   "title": "[2027 신년사] 기후부 장관 “기후위기 대응은 국가적 전환이자 도약의...",
+   "desc": "김성환 기후에너지환경부 장관은 “기후위기 대응은 에너지와 산업, 생활 방식을 바꾸는 국가적 전환이자 도약의 기회”라며 재생에너지 보급 확대와 사회 전반의 탈탄소 전환에 속도를 내겠다고 밝혔다. 김 장관은...",
+   "url": "https://biz.chosun.com/policy/policy_sub/2027/01/01/64OF6ME4YZAHREPFPFABZ4NC4A/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "naver": "https://n.news.naver.com/mnews/article/366/0001215211?sid=101",
+   "pub": "2027-01-01T06:01:00+09:00"
   },
   "4-10": {
    "cat": "스마트농업&기후위기",
-   "title": "이병래 손보협회장 \"보험시장 포화…AI·기후위기서 성장동력 찾겠다\"",
-   "desc": "인공지능(AI) 확산과 인구구조 변화, 기후위기 등은 손해보험업계에 새로운 성장 기회가 될 것으로 내다봤다. 그는 “새로운 위험을 불러오는 동시에 우리 산업의 보장영역을 넓히고 미래 성장의 기회를 열어주고 있다”고...",
-   "url": "https://www.hankyung.com/article/202612312872i",
-   "naver": "https://n.news.naver.com/mnews/article/015/0005371764?sid=101",
-   "pub": "2026-12-31T09:41:00+09:00"
+   "title": "200만년 버텨온 산양…기후위기 시대 생존 시험대",
+   "desc": "인간의 개발로 서식지가 줄고 이동할 길이 끊긴 데다 기후위기까지 생존을 위협하고 있다. 녹록지 않은 생존 여건 속에서도 복원 노력은 결실을 맺고 있다. 국립공원공단이 올해로 월악산 산양 복원 20년을 맞은 가운데...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01407126648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "naver": "https://n.news.naver.com/mnews/article/018/0006433587?sid=102",
+   "pub": "2027-01-01T05:02:00+09:00"
   },
   "5-1": {
    "cat": "농업정책",
-   "title": "농식품부, 한파·강설 농가 피해 대비 점검... 1일부터 영하 10도 한파 '...",
-   "desc": "농식품부  한파 및 강설 대비 상황 점검 회의. [농림축산식품부]  정부가 새해 연휴 한파와 눈에 대비해 비닐하우스와 축사 안전 대책을 점검했다. 1월 1일부터 전국 기온이 영하 10도 아래로 내려간다는 예보에 따른 조치다....",
-   "url": "http://www.newskr.kr/news/articleView.html?idxno=109467",
-   "naver": "http://www.newskr.kr/news/articleView.html?idxno=109467",
-   "pub": "2026-12-31T16:58:00+09:00"
+   "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로 만...",
+   "desc": "송미령 농림축산식품부 장관은 1일 \"농정 대전환의 성과를 구체화해 더 많은 농업인과 국민이 결실을 함께 누리는 한 해로 만들겠다\"고 밝혔다. 송 장관은 이날 신년사를 통해 \"정부 출범 3년 차인 올해는 '무엇을 바꿀...",
+   "url": "https://www.jasm.co.kr/news/view/329708/?sc=Naver",
+   "naver": "https://www.jasm.co.kr/news/view/329708/?sc=Naver",
+   "pub": "2027-01-01T16:10:00+09:00"
   },
   "5-2": {
    "cat": "농업정책",
-   "title": "[산년사]송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해 만들...",
-   "desc": "송미령 농림축산식품부 장관이 내년 농정 대전환의 성과를 농업인과 국민이 체감할 수 있도록 정책 추진에 속도를 내겠다고 밝혔습니다. 송 장관은 신년사를 통해 기후적응형 농업 전환과 농산업 혁신, 농업인 소득·경영...",
-   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128118",
-   "naver": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128118",
-   "pub": "2026-12-31T16:56:00+09:00"
+   "title": "옥천군, ‘기본소득 성과’ 농식품부 장관 표창",
+   "desc": "옥천군이 농어촌 기본소득 시범 사업의 추진 성과를 인정받아 농림축산식품부 장관 기관 표창을 받았습니다. 옥천군은 농어촌 기본소득 사업 시행 이후 인구 5만 명 회복과 지역화폐 가맹점 증가, 면 지역의 상점 확대...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753885&ref=A",
+   "naver": "https://n.news.naver.com/mnews/article/056/0012324463?sid=102",
+   "pub": "2027-01-01T10:04:00+09:00"
   },
   "5-3": {
    "cat": "농업정책",
-   "title": "[신년사]이승돈 농진청장 \"AI·첨단기술로 농업 경쟁력 높이고 현장 체...",
-   "desc": "농진청은 지난해 농림위성을 성공적으로 발사해 위성정보를 활용한 농업관측 기반을 마련하고, 병해충... 이승돈 청장은 \"농진청의 성과는 개발한 기술의 수나 보급 실적에 그치지 않고, 그 기술이 농업인의 어려움을...",
-   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128104",
-   "naver": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128104",
-   "pub": "2026-12-31T16:30:00+09:00"
+   "title": "농식품부, 청창농·후계농 지원정책 개편",
+   "desc": "'질적 성장에서 양적 성장으로'라는 농식품부 청년농 육성정책 기조가 반영된 개편이다. 후계농 선정 후... 김정주 농식품부 농업정책관은 \"개편 내용이 현장에서 차질 없이 시행되도록 지방정부, 관계기관과 함께 꼼꼼히...",
+   "url": "http://www.ikpnews.net/news/articleView.html?idxno=72444",
+   "naver": "http://www.ikpnews.net/news/articleView.html?idxno=72444",
+   "pub": "2027-01-01T09:02:00+09:00"
   },
   "5-4": {
    "cat": "농업정책",
-   "title": "농진청, 반려견의 ‘신체 나이’ 안내",
-   "desc": "혈액 속 DNA 변화로 노화 정도 추정 같은 나이의 반려견이라도 신체 기능과 노화 정도에 따라 건강관리 방법이 달라져야 한다. 농촌진흥청(청장 이승돈)은 반려견의 노화 특성을 이해하고 개체별 건강관리에 활용할 수...",
-   "url": "https://www.farmnmarket.com/news/article.html?no=29279",
-   "naver": "https://www.farmnmarket.com/news/article.html?no=29279",
-   "pub": "2026-12-31T16:28:00+09:00"
+   "title": "“농업기술 혁신의 결실, 농민에게 돌아가도록 할 것”…이승돈 농진청...",
+   "desc": "이 청장은 농진청 내부의 조직·업무혁신도 예고했다. 연구와 보급의 분절적 구조에서 벗어나 동일 부서에서... 이 청장은 “농진청의 성과는 개발한 기술의 수나 보급실적에 그치지 않고, 그 기술이 농민의 어려움을...",
+   "url": "https://www.nongmin.com/article/20261229500704",
+   "naver": "https://n.news.naver.com/mnews/article/662/0000111831?sid=101",
+   "pub": "2027-01-01T09:01:00+09:00"
   },
   "5-5": {
    "cat": "농업정책",
-   "title": "농식품부, 한파·강설 상황 점검…충남·호남 등 집중 관리",
-   "desc": "농식품부는 31일 한파와 강설 대비 상황 점검 회의를 열고 많은 눈이 예상되는 충남·전남·전북·제주 지역을 중심으로 하우스 지주시설 보강과 배수로 정비, 제설·난방 장비 작동 여부 등을 살폈습니다. 김영수 농식품부...",
-   "url": "https://biz.sbs.co.kr/article_hub/20000356148?division=NAVER",
-   "naver": "https://n.news.naver.com/mnews/article/374/0000552355?sid=101",
-   "pub": "2026-12-31T16:25:00+09:00"
+   "title": "이승돈 농진청장 “마늘·양파 등 8대 밭작물 전 과정 기계화 기반 마련...",
+   "desc": "농진청은 새로 개발하는 농기계 16종을 포함해 총 37종의 기계화 기술을 갖출 계획이다. 농가가 새 농기계를... 농진청은 지난해 병해충 진단과 영농 상담을 돕는 ‘AI 이삭이’를 선보인 데 이어 올해는 농가 경영진단...",
+   "url": "https://www.etoday.co.kr/news/view/2667373",
+   "naver": "https://www.etoday.co.kr/news/view/2667373",
+   "pub": "2027-01-01T06:00:00+09:00"
   },
   "5-6": {
    "cat": "농업정책",
-   "title": "무주군, 농어촌 기본소득 효과 빛나…농식품부 장관 현장 점검",
-   "desc": "올해부터 농어촌 기본소득을 지급한 전북 무주군(군수 황인홍)에서 인구와 지역화폐 가맹점이 늘고, 면 소재지에 30년 만에 중국집이 문을 여는 등 변화가 나타나고 있다. 송미령 농림축산식품부 장관은 30일 무주군을...",
-   "url": "https://www.nongmin.com/article/20261231500318",
-   "naver": "https://n.news.naver.com/mnews/article/662/0000111745?sid=102",
-   "pub": "2026-12-31T16:12:00+09:00"
+   "title": "[2027 신년사] 농식품부 장관 “농지 조사 후속 조치, 영농 활동 지장 없...",
+   "desc": "송미령 농림축산식품부 장관이 “농지 조사는 농업인의 영농 활동에 지장이 없도록 후속 조치를 세심하게 추진하겠다”고 1일 밝혔다. 송 장관은 이날 ‘2027년 신년사’를 통해 “조사 과정에서 확인된 현장의 어려움은...",
+   "url": "https://biz.chosun.com/policy/policy_sub/2027/01/01/EHNYC5HU7VFOTF64BIQDOMC2Z4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "naver": "https://n.news.naver.com/mnews/article/366/0001215195?sid=101",
+   "pub": "2027-01-01T00:01:00+09:00"
   },
   "5-7": {
    "cat": "농업정책",
-   "title": "새해 영하 10도 한파 예보…농식품부, 하우스·축사 대비 점검",
-   "desc": "농림축산식품부는 31일 김영수 농식품부 농촌소득에너지정책관 주재로 농촌진흥청과 시도 9개가 참여하는... 농식품부가 발표한 2024년 11월 대설 피해 집계에서는 시설하우스 773㏊와 축사 129㏊가 피해를 입었다....",
-   "url": "https://www.newsis.com/view/NISX20261231_0003931431",
-   "naver": "https://n.news.naver.com/mnews/article/003/0014417616?sid=101",
-   "pub": "2026-12-31T15:01:00+09:00"
+   "title": "송미령 농식품부 장관 \"기후위기 대응·식량안보 강화\"",
+   "desc": "농식품부는 이상기상에 대응하기 위해 스마트농업 육성지구를 기존 17곳에서 25곳으로 확대한다. 기후적응형 품종과 재배기술 개발을 지원하고 인공지능(AI) 기반 홍수 예·경보체계 도입과 농업용수·배수시설 확충에도...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=249139",
+   "naver": "https://www.safetimes.co.kr/news/articleView.html?idxno=249139",
+   "pub": "2027-01-01T00:00:00+09:00"
   },
   "5-8": {
    "cat": "농업정책",
-   "title": "아워홈, 수출 유공 농식품부 장관 표창→빙그레, 국가유산청장 표창 수...",
-   "desc": "식품기업들이 국산 농식품의 해외 판로를 넓히고 제품 포장과 전시를 통해 한국의 문화유산을 국내외에 알린 공로로 정부 표창을 받았다. 아워홈은 국·탕류와 반찬의 해외 시장을 개척해 수출 품목을 다양화한 공로로...",
-   "url": "https://www.slist.kr/news/articleView.html?idxno=793909",
-   "naver": "https://www.slist.kr/news/articleView.html?idxno=793909",
-   "pub": "2026-12-31T11:06:00+09:00"
+   "title": "송미령 농식품부 장관 “농어촌 기본소득 36개군으로 확대⋯농협 2차 개...",
+   "desc": "이투데이=세종=노승길 기자 | 1인당 월 15만원 지역사랑상품권 지급⋯국비 지원 비율 40%→50% 공익직불 예산 첫 3조원 돌파⋯농업진흥지역 밖 밭 직불금 단가 약 25% 인상 청년농 부부, 독립 경영 땐 정착지원금 각각 지급...",
+   "url": "https://www.etoday.co.kr/news/view/2667414",
+   "naver": "https://www.etoday.co.kr/news/view/2667414",
+   "pub": "2027-01-01T00:00:00+09:00"
   },
   "5-9": {
    "cat": "농업정책",
-   "title": "농식품부, 농업법인 과세특례 상시화…국세·지방세 일몰 연장",
-   "desc": "농림축산식품부(이하 농식품부)는 2026년 농업 분야 국세 세법 개정안과 지방세 세법 개정안... 농식품부 김정주 농업정책관은 \"기후 위기 등으로 급변하는 농업 경영환경 속에서 이번 조세특례의 일몰 기한 연장과...",
-   "url": "https://www.nocutnews.co.kr/news/6629412?utm_source=naver&utm_medium=article&utm_campaign=20261231110039",
-   "naver": "https://n.news.naver.com/mnews/article/079/0004225566?sid=103",
-   "pub": "2026-12-31T11:01:00+09:00"
+   "title": "[신년사]송미령 농식품부 장관 \"농업인 소득·경영 안전망 더욱 촘촘하...",
+   "desc": "송미령 농림축산식품부 장관이 1일 \"농업인들께서 안심하고 농사에 전념하실 수 있도록 소득·경영 안전망을 더욱 촘촘하게 구축하겠다\"고 밝혔다. 송 장관은 이날 신년사를 통해 \"정부는 올해 5대 중점과제를 중심으로...",
+   "url": "https://www.newsis.com/view/NISX20261231_0003931124",
+   "naver": "https://n.news.naver.com/mnews/article/003/0014418336?sid=101",
+   "pub": "2027-01-01T00:00:00+09:00"
   },
   "5-10": {
    "cat": "농업정책",
-   "title": "[2027 신년사] 농진청장 “로열티 부담 큰 작물, 국산 품종으로 대체할...",
-   "desc": "이승돈 농촌진흥청장이 “키위, 화훼, 버섯 등 로열티 부담이 큰 품목은 국산 품종으로 대체해 나가겠다”고 31일 밝혔다. 이 청장은 이날 ‘2027년 신년사’를 통해 “기후 변화에 대응해 안정적으로 농산물을 생산할 수...",
-   "url": "https://biz.chosun.com/policy/policy_sub/2026/12/31/O4FRECTKORGKBHLYUA66QMYP2I/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "naver": "https://n.news.naver.com/mnews/article/366/0001215094?sid=101",
-   "pub": "2026-12-31T10:54:00+09:00"
+   "title": "농식품부, 우리 농산물이 기능성 제품 되기까지 '전 주기 지원'",
+   "desc": "농림축산식품부(장관 송미령, 농식품부)가 국산 기능성 소재 발굴부터 사업화까지의 전 주기를 지원해 우리... 농식품부는 지난 2009년부터 한국식품연구원을 통해 '식품기능성평가지원 사업'을 진행해 왔다. 우리...",
+   "url": "http://www.ikpnews.net/news/articleView.html?idxno=72425",
+   "naver": "http://www.ikpnews.net/news/articleView.html?idxno=72425",
+   "pub": "2026-12-31T19:52:00+09:00"
   },
   "6-1": {
    "cat": "로봇&모빌리티",
-   "title": "[단독] 크래프톤, 로봇 '손놀림'은 정교하게… '두뇌'는 가볍게",
-   "desc": "(krafton)'이 로봇 '인공지능(AI)' 기술력 확보에 속도를 내고 있다. '피지컬 AI'가 차세대 기술 산업으로... 이 가운데 본지 취재 결과, 크래프톤 연구진은 최근 AI모델의 추가 학습 없이도 로봇의 정교한 물체 조작...",
-   "url": "https://www.sisaweek.com/news/articleView.html?idxno=239832",
-   "naver": "https://www.sisaweek.com/news/articleView.html?idxno=239832",
-   "pub": "2026-12-31T16:52:00+09:00"
+   "title": "\"로봇 두 대가 축구하고 소파도 옮겨\"…테슬라, 옵티머스 3세대 공개",
+   "desc": "휴머노이드 로봇 옵티머스를 대중 앞에 선보였다. 1일 연합뉴스는 \"전날 테슬라가 사회관계망서비스(SNS) 엑스(X·옛 트위터)를 통해 자사 로봇인 옵티머스 3세대의 구동 영상을 공개했다\"고 보도했다. 보도에 따르면 이번...",
+   "url": "https://view.asiae.co.kr/article/2027010116455655182",
+   "naver": "https://n.news.naver.com/mnews/article/277/0005863363?sid=104",
+   "pub": "2027-01-01T16:47:00+09:00"
   },
   "6-2": {
    "cat": "로봇&모빌리티",
-   "title": "12월 증시 상승 주도한 로봇 '손동작' 주목…'CES 공개' 기대감↑",
-   "desc": "내년 1월 6일 미국에서 열리는 세계 최대 가전전시회 'CES 2027'을 앞두고 피지컬 인공지능(AI)의 핵심인 로봇주에 대한 투자자들의 관심이 높아지고 있다. 이번 행사를 통해 국내 기업들의 휴머노이드 로봇 양산 일정과...",
-   "url": "https://www.news1.kr/finance/general-stock/6404816",
-   "naver": "https://n.news.naver.com/mnews/article/421/0009375267?sid=101",
-   "pub": "2026-12-31T16:42:00+09:00"
+   "title": "안랩, 피지컬 AI 보안 시장 진출…로봇 해킹·오작동 막는다",
+   "desc": "안랩이 로봇 전용 보안 솔루션 '안랩 EPS for ROS'를 출시했다. 안랩 제공 | 서울=한스경제 김진영 기자 | 안랩이 피지컬 인공지능(AI) 시장 확대에 발맞춰 로봇 보안 시장에 진출한다. 기존 산업제어시스템과 생산설비를...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900501",
+   "naver": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900501",
+   "pub": "2027-01-01T16:46:00+09:00"
   },
   "6-3": {
    "cat": "로봇&모빌리티",
-   "title": "규제에 묶인 ‘드론 철가방’…비용에 막힌 ‘로봇 기사님’",
-   "desc": "ETRI는 우주항공청과 함께 최대 40㎏의 화물을 실을 수 있는 ‘드론·로봇 연계 배송’ 기술을 개발하고 있다. 드론과 배송로봇이 화물을 주고받으며 선박이나 도심 내 목적지까지 운송한다. 지난 4년간의 실증을...",
-   "url": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500179?wlog_tag3=naver",
-   "naver": "https://n.news.naver.com/mnews/article/081/0003713918?sid=102",
-   "pub": "2026-12-31T16:42:00+09:00"
+   "title": "[영상] 사람이 로봇 옷 입은 줄…원격조종 없이 축구까지 하는 테슬라 ...",
+   "desc": "휴머노이드 로봇 두 대가 축구공을 놓고 몸싸움을 벌이더니 이내 골대를 향해 공을 차 넣는다. 드리블을... 테슬라는 지난달 31일(현지시간) 엑스(X·옛 트위터)를 통해 자사의 휴머노이드 로봇 ‘옵티머스’ 3세대를...",
+   "url": "https://biz.heraldcorp.com/article/10985992?ref=naver",
+   "naver": "https://n.news.naver.com/mnews/article/016/0002744219?sid=101",
+   "pub": "2027-01-01T14:37:00+09:00"
   },
   "6-4": {
    "cat": "로봇&모빌리티",
-   "title": "20시간 연속 근무에 상자 3천 개…'일하는 로봇' 10만 대 시대 맞은 중국",
-   "desc": "춤을 추고 권투를 하던 중국의 휴머노이드 로봇이 이제는 실제 산업 현장에 투입되고 있습니다. 중국 샤오미는 로봇 2대가 자동차 공장에서 20시간 연속 작업하며 부품 상자 3천 개 넘게 접는 모습을 공개했는데요. 항암...",
-   "url": "https://news.jtbc.co.kr/article/NB12335727?influxDiv=NAVER",
-   "naver": "https://n.news.naver.com/mnews/article/437/0000528272?sid=104",
-   "pub": "2026-12-31T16:34:00+09:00"
+   "title": "홍콩 새해 불꽃 5만발 역대 최대, 사자춤 옷 입은 로봇까지 춤췄다",
+   "desc": "사진=홍콩관광청 제공, 사자춤 의상을 입은 로봇들과 무용수 우위페이의 새해 카운트다운 공연 홍콩... 처음으로 로봇 공연이 열렸다. 무용수 우위페이가 사자춤 의상을 입은 유니트리 휴머노이드 로봇, 로봇개와 함께...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=856745",
+   "naver": "https://www.jemin.com/news/articleView.html?idxno=856745",
+   "pub": "2027-01-01T13:58:00+09:00"
   },
   "6-5": {
    "cat": "로봇&모빌리티",
-   "title": "생명 구할 로봇도 규제 앞에 멈췄다…‘규제 대전환’ 메스를 들자",
-   "desc": "‘수술을 돕는 로봇이 있었다면 달라졌을까.’ 2024년 3월 새벽 2시 경남 양산시 양산부산대병원 응급실에... 수술 보조 로봇을 가르칠 수술 영상 확보부터 난관이다. 사람과 호흡을 맞춰야 하는 휴머노이드는 마땅한 안전...",
-   "url": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500188?wlog_tag3=naver",
-   "naver": "https://n.news.naver.com/mnews/article/081/0003713913?sid=102",
-   "pub": "2026-12-31T16:33:00+09:00"
+   "title": "샤오미 휴머노이드 로봇, 공장서 20시간 동안 박스 3294개 접기 성공",
+   "desc": "범용 로봇 모델 ‘샤오미 로보틱스2’를 공개했다고 인터레스팅엔지니어링 등 외신이 최근 보도했다. 기존 로봇은 대부분 사전에 학습한 작업을 수행하는 데 최적화돼 있어 지시 사항이나 주변 환경이 달라지면 성능이...",
+   "url": "https://zdnet.co.kr/view/?no=20270101095321",
+   "naver": "https://n.news.naver.com/mnews/article/092/0002451578?sid=105",
+   "pub": "2027-01-01T12:01:00+09:00"
   },
   "6-6": {
    "cat": "로봇&모빌리티",
-   "title": "[CES 2027] 개막 D-7 中서 등장한 미녀 로봇 '노라'",
-   "desc": "세계 최대 IT·가전 전시회 'CES 2027' 개막을 일주일여 앞두고 중국 로봇 기업 애지봇(AGIBOT)이 지난 29일 상하이에서 사람과 흡사한 외형의 여성형 휴머노이드 로봇 '노라(NORA)'를 공개했다. 기계적인 외형의 기존...",
-   "url": "http://www.inews24.com/view/9994094",
-   "naver": "https://n.news.naver.com/mnews/article/031/0001088695?sid=101",
-   "pub": "2026-12-31T16:31:00+09:00"
+   "title": "축구하고 실패하면 재도전⋯테슬라가 공개한 '로봇의 진화'",
+   "desc": "두 대의 휴머노이드 로봇이 축구장에서 공을 쫓아 달린다. 상대 로봇의 움직임에 따라 방향을 바꾸고 공을 빼앗아 골대를 향해 슈팅한다. 경기장에 로봇을 조종하는 사람은 보이지 않는다. 로봇이 자체 카메라로 주변...",
+   "url": "http://www.inews24.com/view/9994356",
+   "naver": "https://n.news.naver.com/mnews/article/031/0001088804?sid=105",
+   "pub": "2027-01-01T11:50:00+09:00"
   },
   "6-7": {
    "cat": "로봇&모빌리티",
-   "title": "2027 CES 코 앞 휴머노이드로봇 승자는? [ETF 따라잡기]",
-   "desc": "■ ETF 따라잡기 - 박지환 한국투자신탁운용 ETF마케팅부 차장 돌이켜보면 참 많은 일이 있었던 2026년입니다. 올해는 투자에 관심을 갖는 분들도 많아지고, 시장을 바라보는 시선도 한층 다양했던 것 같은데요. 한 해를...",
-   "url": "https://biz.sbs.co.kr/article_hub/20000356110?division=NAVER",
-   "naver": "https://n.news.naver.com/mnews/article/374/0000552350?sid=101",
-   "pub": "2026-12-31T15:56:00+09:00"
+   "title": "드리블하는 테슬라 로봇, 안에 사람 들어있는줄...",
+   "desc": "pic.twitter.com/vmgDPuHagP— Tesla (@Tesla) December 31, 2026 테슬라가 31일(현지 시각) 소셜네트워크 엑스(X)를 통해 휴머노이드 로봇 ‘옵티머스 3세대’를 공개했다. 이날 테슬라는 2분 39초와 3분 4초 분량 영상...",
+   "url": "https://www.chosun.com/economy/tech_it/2027/01/01/WJG5QQCS4BHSLPM7VEPBA6NDRM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "naver": "https://n.news.naver.com/mnews/article/023/0004018733?sid=105",
+   "pub": "2027-01-01T11:21:00+09:00"
   },
   "6-8": {
    "cat": "로봇&모빌리티",
-   "title": "한국IT직업전문학교, 피지컬AI학과 신설…AI·로봇 융합 인재 양성",
-   "desc": "한국IT직업전문학교(이하 한아전)가 인공지능과 로봇 기술을 융합한 전문 인력 양성을 위해 내년... 교육과정은 인공지능(AI), 로봇공학, 자율주행, 센서 기술 등을 기반으로 주변 환경을 인식하고 상황에 따라 판단...",
-   "url": "https://www.ekn.kr/web/view.php?key=20261231026360204",
-   "naver": "https://www.ekn.kr/web/view.php?key=20261231026360204",
-   "pub": "2026-12-31T15:50:00+09:00"
+   "title": "테슬라, 3세대 휴머노이드 로봇 ‘옵티머스’ 공개… 축구부터 물류 작...",
+   "desc": "테슬라(Tesla)가 인간처럼 달리고 축구를 하는 것은 물론 물류 작업까지 수행하는 3세대 휴머노이드 로봇... 공개된 영상에는 두 대의 로봇이 축구를 하며 공을 몰고 상대 로봇의 움직임에 대응하는 모습이 담겼다. 두...",
+   "url": "https://www.radiokorea.com/news/article.php?uid=514427",
+   "naver": "https://www.radiokorea.com/news/article.php?uid=514427",
+   "pub": "2027-01-01T10:56:00+09:00"
   },
   "6-9": {
    "cat": "로봇&모빌리티",
-   "title": "안랩, 로봇 특화 보안 시스템 ‘안랩 EPS for ROS’ 선봬",
-   "desc": "글로벌 인공지능(AI)-네이티브 보안 플랫폼 기업 안랩이 로봇 시스템을 지원하는 로봇 솔루션 개발에 성공했다. 피지컬AI 시대를 맞아 로봇 단말, 서버 등 각종 시스템을 안정적으로 운용하도록 하는 인프라 구축에...",
-   "url": "https://www.munhwa.com/article/11642615?ref=naver",
-   "naver": "https://n.news.naver.com/mnews/article/021/0002843855?sid=101",
-   "pub": "2026-12-31T15:34:00+09:00"
+   "title": "드리블하다 몸싸움 끝에 골…축구하는 '테슬라 로봇'",
+   "desc": "휴머노이드 로봇 2대가 축구를 하고 있습니다. 드리블을 하고 몸싸움도 벌이다가 골대로 공을 차 넣어 골을 성공시킵니다. 테슬라가 현지 시간 어제 공개한 '자율 휴머노이드 로봇' 옵티머스 3세대 모습입니다. 인간이...",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919388&plink=ORI&cooper=NAVER",
+   "naver": "https://n.news.naver.com/mnews/article/055/0001414655?sid=104",
+   "pub": "2027-01-01T10:48:00+09:00"
   },
   "6-10": {
    "cat": "로봇&모빌리티",
-   "title": "클레로보틱스, CES서 '로봇 눈' 기술 시연",
-   "desc": "생산라인에서 부품 위치가 달라져도 로봇이 스스로 작업 경로를 조정하는 국산 피지컬 인공지능 기술이... 클레로보틱스의 3D 비전 기반 로봇이 모형 손에 달린 실린더에 핀을 꽂고 있다. (사진=클레로보틱스) 기존...",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=03158646645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "naver": "https://n.news.naver.com/mnews/article/018/0006433409?sid=105",
-   "pub": "2026-12-31T15:29:00+09:00"
+   "title": "삼성, 佛 휴머노이드 로봇기업 인수 제안",
+   "desc": "삼성이 자금난으로 법적 청산 절차에 들어간 프랑스 휴머노이드 로봇기업 인챈티드 툴스(Enchanted Tools)에 인수를 제안한 것으로 알려졌다. 레인보우로보틱스를 자회사로 편입한 삼성이 프랑스 로봇 기업까지 품을지...",
+   "url": "https://www.kpinews.kr/newsView/1065576909426634",
+   "naver": "https://www.kpinews.kr/newsView/1065576909426634",
+   "pub": "2027-01-01T10:39:00+09:00"
   },
   "7-1": {
    "cat": "AI",
-   "title": "현금 찾고 식량 쟁인다…북미·유럽에 덮친 ‘AI 둠스데이’ 공포",
-   "desc": "인공지능(AI)을 앞세운 해킹으로 은행과 전기, 수도가 한꺼번에 멈출 수 있다는 ‘AI 둠스데이(종말의 날)’ 공포로 비상시에 쓸 현금을 미리 찾아 두려는 사람이 몰린 결과다. 미국과 유럽에서도 현금과 식량을 쟁이는...",
-   "url": "https://www.donga.com/news/Inter/article/all/20261231/135296820/1",
-   "naver": "https://n.news.naver.com/mnews/article/020/0003773828?sid=104",
-   "pub": "2026-12-31T16:57:00+09:00"
+   "title": "배경훈 부총리 신년사 \"AI 강국으로\"…프론티어 AI 착수·피지컬 AI 1강",
+   "desc": "배경훈 부총리 겸 과학기술정보통신부 장관이 1일 신년사에서 대한민국이 세계적인 인공지능(AI) 강국으로 확고히 자리매김할 수 있도록 하겠다고 밝혔다. 그는 \"AI는 이제 하나의 기술을 넘어 산업 전반의 혁신을...",
+   "url": "https://www.gokorea.kr/news/articleView.html?idxno=891227",
+   "naver": "https://www.gokorea.kr/news/articleView.html?idxno=891227",
+   "pub": "2027-01-01T15:40:00+09:00"
   },
   "7-2": {
    "cat": "AI",
-   "title": "\"AI 네이티브로 거듭나 시장의 판 재설계하자\"",
-   "desc": "정기선 HD현대 회장 신년사 피지컬 AI·부유식 AIDC 등 中조선 추격에 신시장 강조 정기선 HD현대 회장이 2027년 신년 경영 화두로 '시장·인공지능(AI)·안전'을 제시했다. 중국 조선업계의 거센 추격과 급변하는 산업...",
-   "url": "https://www.mk.co.kr/article/12247154",
-   "naver": "https://n.news.naver.com/mnews/article/009/0005785413?sid=101",
-   "pub": "2026-12-31T16:57:00+09:00"
+   "title": "동원로엑스, AI 물류 현장 적용 확대···운송비 절감·자동화 추진",
+   "desc": "동원로엑스가 인공지능(AI)과 로봇을 물류 현장에 접목하며 운영 효율화에 나서고 있다. 운송 과정에서는 AI 기반 경로 분석을 통한 유류비 절감을 추진하고, 물류센터에서는 자율주행 로봇을 활용해 화물 이송을...",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=752161",
+   "naver": "https://www.polinews.co.kr/news/articleView.html?idxno=752161",
+   "pub": "2027-01-01T15:33:00+09:00"
   },
   "7-3": {
    "cat": "AI",
-   "title": "“차라리 개발 접을까”…데이터에 막힌 AI 로봇, 혁신은 출발도 못했다",
-   "desc": "인공지능(AI) 로봇이 와인 한 잔 따르는 법을 익히려면 최소 100번의 ‘과외’가 필요하다. 로봇의 과외... AI 업계에서 “출시를 미루자”, “차라리 접을까” 등 고민이 잇따르는 이유다. 황영규 알체라 대표는 12월 15일...",
-   "url": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500191?wlog_tag3=naver",
-   "naver": "https://n.news.naver.com/mnews/article/081/0003713915?sid=102",
-   "pub": "2026-12-31T16:36:00+09:00"
+   "title": "배경훈 부총리 \"피지컬 AI 세계 1강 도전\"",
+   "desc": "정부가 피지컬 AI 세계 1강에 도전한다는 목표를 내놨다. 배경훈 부총리 겸 과학기술정보통신부 장관은 1일 신년사에서 \"과학기술과 AI가 대한민국 경제의 새로운 성장동력이 되고 국민의 일상에 실질적인 변화를...",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190111.html",
+   "naver": "https://n.news.naver.com/mnews/article/448/0000661004?sid=101",
+   "pub": "2027-01-01T15:32:00+09:00"
   },
   "7-4": {
    "cat": "AI",
-   "title": "강남구, 내년 조직개편…'인공지능로봇과' 만든다",
-   "desc": "서울 강남구는 내년 1월1일부터 인공지능로봇과 등 7개 과를 신설하고 기존 6국 39과 체제를 8국 42과 체제로 개편한다고 31일 밝혔다. 이번 조직개편은 재건축과 문화·관광, 교통 등 주요 현안에 행정력을 집중하고...",
-   "url": "https://www.newsis.com/view/NISX20261231_0003931666",
-   "naver": "https://n.news.naver.com/mnews/article/003/0014417879?sid=102",
-   "pub": "2026-12-31T16:36:00+09:00"
+   "title": "AI 시대 농업전문언론, '현장·사유·연결' 핵심 키워드",
+   "desc": "한국농업신문, NEWSFARM 인공지능(AI)이 기사 작성 효율을 끌어올리는 시대, 농업전문언론의 해법은 결국... 포털 중심 소비 확산으로 지면 편집의 영향력이 약해진 데 이어 AI 도입 뒤 문장 작성 비중은 더 낮아질 것으로 봤다....",
+   "url": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103453",
+   "naver": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103453",
+   "pub": "2027-01-01T15:28:00+09:00"
   },
   "7-5": {
    "cat": "AI",
-   "title": "[중국증시 마감] 상승으로 2026년 마무리, AI 보안·구리 공급 우려에 테...",
-   "desc": "AI를 활용한 사이버 공격이 늘면서 보안 투자 확대 기대가 커진 가운데, 특히 최근 중국 기업들의 결제... 로이터는 12월 28일 소식통을 인용해 중국공상은행, 중국농업은행, 중국건설은행 등 3대 국유은행이 AI 기반...",
-   "url": "https://www.newspim.com/news/view/20261231000776",
-   "naver": "https://www.newspim.com/news/view/20261231000776",
-   "pub": "2026-12-31T16:32:00+09:00"
+   "title": "[사설] ‘AI 강국’을 짓겠다는 그곳에 사람이 산다",
+   "desc": "인공지능(AI) 데이터센터를 빨리 짓도록 특별법을 만들었다. 3월 10일 시행하는 이 법에 따르면, 인허가... 반도체 공장을 늘리고 전국에 AI 데이터센터를 짓고 피지컬 AI를 육성하겠다며 “오직 속도전만이 살길이다”라고...",
+   "url": "https://newscham.net/130380/",
+   "naver": "https://newscham.net/130380/",
+   "pub": "2027-01-01T15:00:00+09:00"
   },
   "7-6": {
    "cat": "AI",
-   "title": "中, 반간첩법 대폭 강화…외국인 접촉부터 AI·드론까지 단속",
-   "desc": "인공지능(AI)과 드론을 활용한 활동은 물론 외국인의 중국 내 인사 접촉까지 처벌 대상에 포함될 수 있어... 새 조례는 인터넷과 AI, 드론 등을 활용해 국가안보를 위협하는 행위를 규제 대상에 포함했다. 국가안보를...",
-   "url": "https://www.dailian.co.kr/news/view/1734524/?sc=Naver",
-   "naver": "https://n.news.naver.com/mnews/article/119/0003172939?sid=104",
-   "pub": "2026-12-31T16:32:00+09:00"
+   "title": "강신철 국방장관, 새해 KF-21 지휘비행…AI·무인체계 전환 강조 [현장영...",
+   "desc": "강신철 국방부 장관이 새해 첫날 한국형 전투기 KF-21에 탑승해 지휘비행을 하며 육·해·공군과 해병대 작전부대의 대비태세를 점검했습니다. 이 내용 현장영상으로 확인하시죠.",
+   "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000567088",
+   "naver": "https://n.news.naver.com/mnews/article/449/0000372584?sid=100",
+   "pub": "2027-01-01T14:17:00+09:00"
   },
   "7-7": {
    "cat": "AI",
-   "title": "60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로",
-   "desc": "합류…AI 중심 전시회 외연 확장 ㆍ美 행정부 핵심 인사 대거 참석…자율주행·에너지·방산 등 산업 정책... 60주년을 맞은 CES가 전통 가전 전시회를 넘어 인공지능(AI)을 중심으로 산업계의 변화와 정책 방향을...",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004593",
-   "naver": "https://it.chosun.com/news/articleView.html?idxno=3000000004593",
-   "pub": "2026-12-31T16:30:00+09:00"
+   "title": "AI 동반 문화…무엇이든 AI에게 묻는 시대, 인간에게 남은 일은 뭘까[성...",
+   "desc": "그 첫 번째 코드로는 ‘인공지능(AI) 동반 문화’를 골랐다. 무인도에 가서 문명과 담을 쌓고 살지 않는 한 이제 누구도 AI를 피해갈 순 없다. AI는 우리를 어디로 데려가는 걸까. AI가 만든 노래에 마음이 흔들리다...",
+   "url": "https://weekly.khan.co.kr/article/202701011353001",
+   "naver": "https://n.news.naver.com/mnews/article/033/0000054505?sid=103",
+   "pub": "2027-01-01T13:53:00+09:00"
   },
   "7-8": {
    "cat": "AI",
-   "title": "용인엔 반도체, 새만금엔 AI센터···2027년 재계 투자 달력 보니",
-   "desc": "내년 국내 주요 기업의 투자 일정을 보면 AI용 메모리와 자율주행·로봇 개발에 필요한 연산 기반을... 인공지능(AI) 데이터센터를 당초 계획보다 키웠다. 배터리업계는 기존 공장의 생산라인을 바꿔 전력망에 쓸...",
-   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426159",
-   "naver": "https://www.sisajournal-e.com/news/articleView.html?idxno=426159",
-   "pub": "2026-12-31T16:24:00+09:00"
+   "title": "김제시, 피지컬 AI·농생명·새만금으로 미래 도약",
+   "desc": "2027년 김제시가 피지컬 AI와 농생명산업, 새만금을 중심으로 미래 성장동력 확보에 나선다. 시민 삶의 질 향상을 위한 기본사회 구현과 지역경제 활성화, 균형발전을 함께 추진해 산업 성장과 시민 행복이 공존하는...",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726944",
+   "naver": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726944",
+   "pub": "2027-01-01T11:08:00+09:00"
   },
   "7-9": {
    "cat": "AI",
-   "title": "재난안전·진로체험에 XR·AI 접목…엘콤XR, 안전·평생교육 2개 협회와...",
-   "desc": "행안부 지정 기관과 지진·화재·기후재난 XR 실습 프로그램 개발 평생교육협회와 AI·로봇 교육 및 성인... [사진=엘콤XR] 실습 중심의 재난안전교육과 진로·평생교육 과정에 확장현실(XR)과 인공지능(AI), 피지컬 AI 기술이...",
-   "url": "https://www.ajunews.com/view/20261231162018131",
-   "naver": "https://www.ajunews.com/view/20261231162018131",
-   "pub": "2026-12-31T16:24:00+09:00"
+   "title": "유희태 \"피지컬AI·수소 두 날개로 비상…전북 제1경제도시 도약\"",
+   "desc": "유 군수는 \"7368억원 규모의 전국 최초 피지컬AI 실증단지 선정과 AI 데이터센터 구축 협약, 수소특화 국가산업단지 예비타당성조사 통과, 반도체 소재·부품·장비(소부장) 특화단지 지정 등 미래 성장동력을 확보했다\"고...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900474",
+   "naver": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900474",
+   "pub": "2027-01-01T10:40:00+09:00"
   },
   "7-10": {
    "cat": "AI",
-   "title": "에코피스, CES 2027서 혁신상 받은 AI 자율 부유식 담수화 로봇 공개… ...",
-   "desc": "참가해 AI 기반 자율 부유식 담수화 로봇 'ECO-BOT Desalo'를 선보인다고 밝혔다. 회사는 이번 전시에서 북미 담수화·수처리 기업과 물 인프라 운영사를 비롯해 환경 솔루션 유통사, 글로벌 OEM, 로봇·AI 기업...",
-   "url": "https://kr.aving.net/news/articleView.html?idxno=1818714",
-   "naver": "https://kr.aving.net/news/articleView.html?idxno=1818714",
-   "pub": "2026-12-31T16:22:00+09:00"
+   "title": "[CES 미리보기] ③ 에이전틱·피지컬 AI 확산…반도체부터 TV까지 격전",
+   "desc": "글로벌 반도체 상위 10개사 중 8곳 참가…AI 인프라 경쟁 확대 피지컬 AI 대응할 저전력 반도체·센싱 기술 주목 스마트폰·XR·TV 등 차세대 AI 기기 시장 선점 경쟁 [디지털데일리 고성현기자] 에이전틱 인공지능(AI)과...",
+   "url": "https://www.ddaily.co.kr/page/view/2026123014314791262",
+   "naver": "https://n.news.naver.com/mnews/article/138/0002253947?sid=105",
+   "pub": "2027-01-01T10:01:00+09:00"
   }
  }
 }
